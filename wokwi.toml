@@ -1,7 +1,7 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
-rfc2217ServerPort = 43015
-gdbServerPort = 43016
-vcdFile = 'docs/captures/lab3/active.vcd'
+firmware = "firmware/build-lab5/benchlevel.hex"
+elf = "firmware/build-lab5/benchlevel.elf"
+rfc2217ServerPort = 49035
+gdbServerPort = 49036
+vcdFile = "benchlevel-session.vcd"

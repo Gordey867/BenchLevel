@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: make build
-      - run: make test
+        with:
+          submodules: true
+      - run: make build PLATFORM=linux/amd64
+      - run: make test PLATFORM=linux/amd64
       - run: make coverage

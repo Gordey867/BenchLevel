@@ -138,18 +138,6 @@
       []
     ],
     [
-      "logic:D0",
-      "nucleo:PB8",
-      "green",
-      []
-    ],
-    [
-      "logic:D1",
-      "nucleo:PB9",
-      "blue",
-      []
-    ],
-    [
       "logic:D2",
       "nucleo:PA2",
       "orange",
@@ -213,6 +201,12 @@
       "logic:D7",
       "nucleo:PA7",
       "orange",
+      []
+    ],
+    [
+      "logic:D0",
+      "nucleo:PA4",
+      "green",
       []
     ]
   ],
