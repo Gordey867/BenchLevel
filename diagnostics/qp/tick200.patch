@@ -1,0 +1,9 @@
+--- a/firmware/App/qp/FreeRTOSConfig.h
++++ b/firmware/App/qp/FreeRTOSConfig.h
+@@ -1,5 +1,6 @@
+ #ifndef BENCH_AO_KERNEL_H
+ #define BENCH_AO_KERNEL_H
++#define BENCH_TICK_HZ 200
+ #include "/base/firmware/Platform/FreeRTOSConfig.h"
+ #undef configSUPPORT_STATIC_ALLOCATION
+ #define configSUPPORT_STATIC_ALLOCATION 1

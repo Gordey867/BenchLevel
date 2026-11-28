@@ -1,0 +1,23 @@
+digraph states {
+ graph [rankdir=TB,bgcolor=white,nodesep=.50,ranksep=.37,margin=.08,fontname="Arial",fontsize=13];
+ node [shape=box,style="rounded",fontname="Arial",fontsize=13,margin=".18,.08"];
+ edge [fontname="Arial",fontsize=11,arrowsize=.70];
+ subgraph cluster_p {
+  label="Plane · operating"; style=rounded;
+  p [shape=point]; p -> measuring;
+  measuring -> degraded [label="SERVICE\nстан ERROR"];
+  degraded -> measuring [label="SERVICE\nстан вийшов з ERROR"];
+ }
+ subgraph cluster_c {
+  label="Console"; style=rounded;
+  c [shape=point]; c -> available; sending [label="sending\nTX_READY: наступний байт"];
+  available -> sending [label="є рядок TX"];
+  sending -> available [label="TX_END\nбуфер порожній"];
+ }
+ subgraph cluster_s {
+  label="Storage"; style=rounded;
+  s [shape=point]; s -> idle; idle [label="idle\nMEDIA_STEP: ігнорувати"]; writing [label="writing\nentry: arm STEP\nexit: disarm STEP"];
+  idle -> writing [label="MEDIA_REQ\nSAVE прийнято"];
+  writing -> idle [label="MEDIA_STEP\nперевірка або відмова"];
+ }
+}

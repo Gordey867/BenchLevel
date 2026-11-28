@@ -1,0 +1,6 @@
+{
+  "uart": "evidence/window-b/isolated-short/D2-uart.raw",
+  "accepted_limit": 1,
+  "accepted_stats": 1,
+  "adjacent_with_complete_stats": false
+}

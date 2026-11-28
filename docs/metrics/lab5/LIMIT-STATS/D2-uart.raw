@@ -1,0 +1,10 @@
+BOOT BenchLevel git=9df27c1392fa source=e540d2184e7b49e0 clock=HAL_TICK_1ms HCLK=48000000 nv=0
+t=7 id=00 state=ERROR x=0 y=0 limx=500 limy=500 angle=0 adc=0 adc_ok=0 seq=0 err=OK errors=0 nv=0 phase=0
+t=507 id=00 state=ERROR x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=0 err=BAD_ID errors=1 nv=0 phase=0
+ACK n=1 cmd=7 ok=1 t_us=591000
+EVT n=1 rx_us=589000 act_us=591000 resolution_us=1000
+t=1007 id=00 state=ERROR x=0 y=0 limx=800 limy=1500 angle=0 adc=1365 adc_ok=1 seq=0 err=BAD_ID errors=1 nv=0 phase=0
+t=1507 id=68 state=ERROR x=0 y=0 limx=800 limy=1500 angle=0 adc=1365 adc_ok=1 seq=0 err=TIMEOUT errors=2 nv=0 phase=0
+ACK n=2 cmd=2 ok=1 t_us=2009000
+EVT n=2 rx_us=1612000 act_us=2009000 resolution_us=1000
+STAT name=control n=47502 timing=unavailable reso

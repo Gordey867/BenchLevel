@@ -1,0 +1,8 @@
+BOOT BenchLevel git=9df27c1392fa source=963d4f4eba10edee clock=HAL_TICK_1ms HCLK=48000000 nv=0
+t=7 id=00 state=ERROR x=0 y=0 limx=500 limy=500 angle=0 adc=0 adc_ok=0 seq=0 err=OK errors=0 nv=0 phase=0
+t=507 id=00 state=ERROR x=0 y=0 limx=2752 limy=2752 angle=0 adc=2050 adc_ok=1 seq=0 err=BAD_ID errors=1 nv=0 phase=0
+t=1007 id=00 state=ERROR x=0 y=0 limx=2752 limy=2752 angle=0 adc=2050 adc_ok=1 seq=0 err=BAD_ID errors=1 nv=0 phase=0
+t=1507 id=68 state=ERROR x=0 y=0 limx=2752 limy=2752 angle=0 adc=2050 adc_ok=1 seq=0 err=NACK errors=2 nv=0 phase=0
+t=2007 id=68 state=ERROR x=0 y=0 limx=2752 limy=2752 angle=0 adc=2050 adc_ok=1 seq=0 err=NACK errors=2 nv=0 phase=0
+t=2507 id=00 state=ERROR x=0 y=0 limx=2752 limy=2752 angle=0 adc=2050 adc_ok=1 seq=0 err=TIMEOUT errors=3 nv=0 phase=0
+t=3007 id=00 state=ERROR x=0 y=0 limx=2752 limy=2752 angle=0 adc=2050 adc_ok=1 seq=0 err=TIMEOUT errors=3 nv=0 pha

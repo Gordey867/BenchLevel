@@ -1,0 +1,159 @@
+{
+  "runs": {
+    "tick200": {
+      "source": "72143cbd786a4c4f",
+      "elf_sha256": "4f2193b0eade52d52362525c80c47052a5df57a37bc2f04b0b4ebf26cbf69a9f",
+      "acquired_utc": "2026-11-26T22:00:35.148198+00:00",
+      "serial_bytes": 482,
+      "source_seen": true,
+      "adc": [],
+      "fatal": [
+        "FATAL qf_dyn id=630"
+      ],
+      "boots": 2,
+      "native_vcd": false,
+      "wire_input": null,
+      "requested": [],
+      "qstat": [],
+      "tasks": []
+    },
+    "queue-wire": {
+      "source": "c0583aeb4c638ac5",
+      "elf_sha256": "97d325b585934c9b7ebe470c5ca75936c424ab2dc055482972cc97c21da07293",
+      "acquired_utc": "2026-11-26T22:04:17.016339+00:00",
+      "serial_bytes": 457,
+      "source_seen": true,
+      "adc": [],
+      "fatal": [
+        "FATAL qf_port id=630"
+      ],
+      "boots": 2,
+      "native_vcd": false,
+      "wire_input": null,
+      "requested": [],
+      "qstat": [],
+      "tasks": []
+    },
+    "block-bus": {
+      "source": "963d4f4eba10edee",
+      "elf_sha256": "79f1ac29670a2a845958ca07fa451942752d89c14dbc179d8bc27c503c849ecf",
+      "acquired_utc": "2026-11-26T22:03:00.393538+00:00",
+      "serial_bytes": 908,
+      "source_seen": true,
+      "adc": [
+        [
+          2752,
+          2752,
+          2050
+        ]
+      ],
+      "fatal": [],
+      "boots": 1,
+      "native_vcd": false,
+      "wire_input": null,
+      "requested": [],
+      "qstat": [],
+      "tasks": []
+    },
+    "queue-small": {
+      "source": "c0583aeb4c638ac5",
+      "elf_sha256": "97d325b585934c9b7ebe470c5ca75936c424ab2dc055482972cc97c21da07293",
+      "acquired_utc": "2026-11-26T21:52:21.252128+00:00",
+      "serial_bytes": 542,
+      "source_seen": true,
+      "adc": [
+        [
+          500,
+          500,
+          0
+        ]
+      ],
+      "fatal": [],
+      "boots": 1,
+      "native_vcd": false,
+      "wire_input": null,
+      "requested": [
+        "QSTAT"
+      ],
+      "qstat": [],
+      "tasks": []
+    },
+    "nominal-tick": {
+      "source": "ad5d814640a8df4f",
+      "elf_sha256": "8aa5c55cc1a97113d10df0f685e76206144048334a9739b994582979eff52e31",
+      "acquired_utc": "2026-11-26T21:59:14.127912+00:00",
+      "serial_bytes": 861,
+      "source_seen": true,
+      "adc": [
+        [
+          2000,
+          2000,
+          1365
+        ]
+      ],
+      "fatal": [
+        "FATAL qf_dyn id=630",
+        "FATAL qf_dyn id=630"
+      ],
+      "boots": 2,
+      "native_vcd": true,
+      "wire_input": "",
+      "requested": [],
+      "qstat": [],
+      "tasks": []
+    },
+    "pool-small": {
+      "source": "9117684e1b5e07a3",
+      "elf_sha256": "083efbfc69418f461dfc5d0bb46aabe818a9a60b4446afc3330a87f8861d8c24",
+      "acquired_utc": "2026-11-26T21:56:01.751520+00:00",
+      "serial_bytes": 549,
+      "source_seen": true,
+      "adc": [
+        [
+          5000,
+          5000,
+          4095
+        ]
+      ],
+      "fatal": [
+        "FATAL qf_port id=630"
+      ],
+      "boots": 2,
+      "native_vcd": false,
+      "wire_input": null,
+      "requested": [
+        "QSTAT"
+      ],
+      "qstat": [],
+      "tasks": []
+    },
+    "readouts": {
+      "source": "e540d2184e7b49e0",
+      "elf_sha256": "72dc6ad8a09cb83f124624813a3ee1edf5c128c109319cf2ec21fd82d612a26a",
+      "acquired_utc": "2026-11-26T22:05:59.260964+00:00",
+      "serial_bytes": 798,
+      "source_seen": true,
+      "adc": [
+        [
+          2000,
+          2000,
+          1365
+        ]
+      ],
+      "fatal": [
+        "FATAL qf_port id=630"
+      ],
+      "boots": 2,
+      "native_vcd": false,
+      "wire_input": null,
+      "requested": [
+        "QSTAT",
+        "STACK"
+      ],
+      "qstat": [
+        "QSTAT sampled_peak_plane=2 console=1 storage=0 min_input=51 min_message=6"
+      ],
+      "tasks": []
+    }
+  }
+}

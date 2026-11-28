@@ -1,0 +1,11 @@
+{
+  "mode": "queue-wire",
+  "elf": "benchlevel.elf",
+  "sha256": "97d325b585934c9b7ebe470c5ca75936c424ab2dc055482972cc97c21da07293",
+  "source": "c0583aeb4c638ac5",
+  "inputs": [
+    ""
+  ],
+  "inter_byte_s": 0.04,
+  "method": "An isolated line delimiter only"
+}

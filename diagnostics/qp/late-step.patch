@@ -1,0 +1,16 @@
+--- a/firmware/App/qp/storage.c
++++ b/firmware/App/qp/storage.c
+@@ -47,7 +47,12 @@
+ {
+     switch (e->sig) {
+     case Q_ENTRY_SIG: QTimeEvt_armX(&me->step,1,1); return Q_HANDLED();
+-    case Q_EXIT_SIG: (void)QTimeEvt_disarm(&me->step); return Q_HANDLED();
++    case Q_EXIT_SIG: {
++        static const QEvt stale=QEVT_INITIALIZER(MEDIA_STEP);
++        (void)QTimeEvt_disarm(&me->step);
++        QACTIVE_POST(AO_Storage,&stale,0);
++        return Q_HANDLED();
++    }
+     case MEDIA_STEP:
+         if (board_media_step(&me->journal)) { notify(me,0,true); return Q_TRAN(&idle); }
+         return Q_HANDLED();

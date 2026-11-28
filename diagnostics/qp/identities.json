@@ -1,0 +1,52 @@
+[
+  {
+    "variant": "block-bus",
+    "elf_sha256": "79f1ac29670a2a845958ca07fa451942752d89c14dbc179d8bc27c503c849ecf",
+    "hex_sha256": "98e641a638cef367582e237be3f089b5be8ffafc2a367f0f13cfeffca7645a00"
+  },
+  {
+    "variant": "block-storage",
+    "elf_sha256": "2c1d72d6b99436886bd303dfd06cc4d9e12f0cdf5f059933789535972f5eb952",
+    "hex_sha256": "03537b1214bdd34accb222f856d3767179407aac6d6295acd9c8ca53752cb6af"
+  },
+  {
+    "variant": "late-step",
+    "elf_sha256": "18d44ac951f9ef5321347b465b029b6f0e4fb95afc386d620a0904370e3491ad",
+    "hex_sha256": "51ace2bececa24dd2d7581ecc837f52001dcfa0255996e0eb14167e13355e9da"
+  },
+  {
+    "variant": "owner-compact",
+    "elf_sha256": "07fbfa8ba6efcdeceeca84d85350af317240919a24c96f36c6a799628f971845",
+    "hex_sha256": "7bb92ffbce67e841a128f74dae4da827a698dfa3102a0ef583e16b1b7e40cbad"
+  },
+  {
+    "variant": "owner-oz",
+    "elf_sha256": "ddab3e2c438f401b147142b3ef619f9e63724d55cbcc37e38ed151901a08316f",
+    "hex_sha256": "f7ae0d9df505c031bd74cd2559a064326bc54457f1e73c1d847c8333fa517e79"
+  },
+  {
+    "variant": "pool-small",
+    "elf_sha256": "083efbfc69418f461dfc5d0bb46aabe818a9a60b4446afc3330a87f8861d8c24",
+    "hex_sha256": "f00c036488aa5ba2da53193a0ea618de057aa71e40224f9205ba3a9c355f21df"
+  },
+  {
+    "variant": "queue-small",
+    "elf_sha256": "97d325b585934c9b7ebe470c5ca75936c424ab2dc055482972cc97c21da07293",
+    "hex_sha256": "30135227aa181869b53b7a8e84bfcd80c46184b6117f0cf15c63b12c05a51146"
+  },
+  {
+    "variant": "rtc30",
+    "elf_sha256": "8f4241d5040b643824a25cd1f6efd0c8fe84619ecdc2a5b1646bd702203ca98a",
+    "hex_sha256": "cfc880de755ad7303b8ed19c68ee0526d38fd639550ed4d24fea20fc8645a191"
+  },
+  {
+    "variant": "starvation",
+    "elf_sha256": "e204d1dc474fbc3bddbee8a4c0166eaaa99a3fbb893fba12303b05590d5ebf8d",
+    "hex_sha256": "0788c3b8f28b29035ea9c4ecdd76fcec740a38004874143c7bf6de0a6745d86f"
+  },
+  {
+    "variant": "tick200",
+    "elf_sha256": "4f2193b0eade52d52362525c80c47052a5df57a37bc2f04b0b4ebf26cbf69a9f",
+    "hex_sha256": "3141e615d826d6e23ad2f3f205b88bec0fd93d46544f682445f0bca510f1e977"
+  }
+]

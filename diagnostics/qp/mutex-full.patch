@@ -1,0 +1,167 @@
+--- a/firmware/App/qp/board_ao.c
++++ b/firmware/App/qp/board_ao.c
+@@ -8,9 +8,10 @@
+ static QF_MPOOL_EL(Input) inputs[52];
+ static QF_MPOOL_EL(Output) messages[8];
+ _Static_assert(sizeof(MediaEvent)<=sizeof(Output),"media pool capacity");
+-static const QEvt start=QEVT_INITIALIZER(START_IO),sent=QEVT_INITIALIZER(TX_END),ready=QEVT_INITIALIZER(TX_READY);
++static const QEvt start=QEVT_INITIALIZER(START_IO),sent=QEVT_INITIALIZER(TX_END);
+ static volatile uint32_t rx_sequence,rx_lost,uart_errors,switches,received;
+ static unsigned armed;
++static char const *volatile tx_next;
+ static bool kernel_ready;
+ static unsigned queue_peak[3];
+ uint32_t adc_timeouts,adc_service_max;
+@@ -51,11 +52,7 @@
+         armed,!armed,(unsigned long)received,armed?HAL_OK:HAL_ERROR,
+         armed?HAL_UART_STATE_BUSY_RX:HAL_UART_STATE_READY,!armed);
+ }
+-void board_put(uint8_t value,bool last)
+-{
+-    USART2->TDR=value;
+-    USART2->CR1 |= last?USART_CR1_TCIE:USART_CR1_TXEIE_TXFNFIE;
+-}
++void board_transmit(char const *line) { tx_next=line; USART2->CR1 |= USART_CR1_TXEIE_TXFNFIE; }
+ void USART2_IRQHandler(void)
+ {
+     uint32_t f=USART2->ISR;
+@@ -73,8 +70,11 @@
+         } else ++rx_lost;
+     }
+     if ((f&USART_ISR_TXE_TXFNF) && (USART2->CR1&USART_CR1_TXEIE_TXFNFIE)) {
+-        USART2->CR1 &= ~USART_CR1_TXEIE_TXFNFIE;
+-        QACTIVE_POST_FROM_ISR(AO_Console,&ready,&woken,0);
++        USART2->TDR=(uint8_t)*tx_next++;
++        if (!*tx_next) {
++            USART2->CR1 &= ~USART_CR1_TXEIE_TXFNFIE;
++            USART2->CR1 |= USART_CR1_TCIE;
++        }
+     } else if ((f&USART_ISR_TC) && (USART2->CR1&USART_CR1_TCIE)) {
+         USART2->ICR=USART_ICR_TCCF; USART2->CR1 &= ~USART_CR1_TCIE;
+         QACTIVE_POST_FROM_ISR(AO_Console,&sent,&woken,0);
+--- a/firmware/App/qp/plane.c
++++ b/firmware/App/qp/plane.c
+@@ -129,7 +129,11 @@
+             r->limit_x=l->axis_limit[0]; r->limit_y=l->axis_limit[1];
+             r->x_mdeg=l->axis_mdeg[0]; r->y_mdeg=l->axis_mdeg[1]; r->fixed_limits=l->fixed_limits;
+         }
+-        QACTIVE_POST(AO_Storage,&request->super,0);
++        if (request->command==CMD_SAVE) QACTIVE_POST(AO_Storage,&request->super,0);
++        else {
++            extern void diagnostic_read_locked(MediaEvent *);
++            diagnostic_read_locked(request);
++        }
+         return;
+     }
+     Output *out=reply(in->serial,in->stamp);
+--- a/firmware/App/qp/product.h
++++ b/firmware/App/qp/product.h
+@@ -13,7 +13,7 @@
+ #define BENCH_NAME(ao,name) QActive_setAttr(ao,TASK_NAME_ATTR,name)
+ #define BENCH_STACK_ARGS(name) name,sizeof(name)
+ #endif
+-enum Signals { SERVICE=Q_USER_SIG, RX_CHAR, TX_END, COMMAND, REPORT, MEDIA_REQ, MEDIA_REPLY, MEDIA_STEP, START_IO, BUS_IRQ, STATS_ROW, TX_READY };
++enum Signals { SERVICE=Q_USER_SIG, RX_CHAR, TX_END, COMMAND, REPORT, MEDIA_REQ, MEDIA_REPLY, MEDIA_STEP, START_IO, BUS_IRQ, STATS_ROW };
+ enum { TASKS=CMD_BAD+1, STACK, QSTAT };
+ typedef struct {
+     QEvt super;
+@@ -47,7 +47,7 @@
+ void board_measure(bool on);
+ void board_command_marker(void);
+ void board_receive(void);
+-void board_put(uint8_t value,bool last);
++void board_transmit(char const *line);
+ uint32_t board_rx_lost(void);
+ uint32_t board_uart_errors(void);
+ void board_rx_row(char *out,size_t n);
+--- a/firmware/App/qp/storage.c
++++ b/firmware/App/qp/storage.c
+@@ -1,4 +1,7 @@
+ #include "product.h"
++#include "semphr.h"
++static StaticSemaphore_t lock_memory;
++static SemaphoreHandle_t media_lock;
+ 
+ typedef struct {
+     QActive super;
+@@ -26,6 +29,8 @@
+ static QState initial(Storage *me,QEvt const *e)
+ {
+     (void)e;
++    media_lock=xSemaphoreCreateMutexStatic(&lock_memory);
++    configASSERT(media_lock);
+     calibration_scan(&me->journal,board_media());
+     return Q_TRAN(&idle);
+ }
+@@ -35,6 +40,7 @@
+     if (e->sig==MEDIA_REQ) {
+         MediaEvent const *r=(MediaEvent const *)e;
+         if (r->command==CMD_SAVE && calibration_save(&me->journal,&r->record)) {
++            configASSERT(xSemaphoreTake(media_lock,portMAX_DELAY)==pdTRUE);
+             notify(me,r,true);
+             return Q_TRAN(&writing);
+         }
+@@ -47,7 +53,7 @@
+ {
+     switch (e->sig) {
+     case Q_ENTRY_SIG: QTimeEvt_armX(&me->step,1,1); return Q_HANDLED();
+-    case Q_EXIT_SIG: (void)QTimeEvt_disarm(&me->step); return Q_HANDLED();
++    case Q_EXIT_SIG: xSemaphoreGive(media_lock); (void)QTimeEvt_disarm(&me->step); return Q_HANDLED();
+     case MEDIA_STEP:
+         if (board_media_step(&me->journal)) { notify(me,0,true); return Q_TRAN(&idle); }
+         return Q_HANDLED();
+@@ -59,6 +65,14 @@
+     default: return Q_SUPER(&QHsm_top);
+     }
+ }
++void diagnostic_read_locked(MediaEvent *request)
++{
++    configASSERT(xSemaphoreTake(media_lock,portMAX_DELAY)==pdTRUE);
++    notify(&storage,request,request->command==CMD_EXPORT ||
++        (storage.journal.phase==CAL_IDLE && storage.journal.available));
++    xSemaphoreGive(media_lock);
++    QF_gc(&request->super);
++}
+ void storage_start(void)
+ {
+     static QEvtPtr queue[8];
+--- a/firmware/App/qp/terminal.c
++++ b/firmware/App/qp/terminal.c
+@@ -14,7 +14,7 @@
+     QActive super;
+     Console parser;
+     Line pending[8], current;
+-    unsigned head,count,tx_index;
++    unsigned head,count;
+     uint32_t byte_sequence,commands,tx_lost,acted;
+     bool outstanding,answered,event_due,polling_row;
+     unsigned row,rows;
+@@ -99,11 +99,6 @@
+         me->outstanding=false; me->answered=true;
+     }
+ }
+-static void transmit_byte(Terminal *me)
+-{
+-    uint8_t value=(uint8_t)me->tx[me->tx_index++];
+-    board_put(value,me->tx[me->tx_index]==0);
+-}
+ static bool next_line(Terminal *me)
+ {
+     if (me->outstanding) return false;
+@@ -130,7 +125,7 @@
+     } else if (me->telemetry[0]) {
+         strcpy(me->tx,me->telemetry); me->telemetry[0]=0;
+     } else return false;
+-    me->tx_index=0; transmit_byte(me);
++    board_transmit(me->tx);
+     return true;
+ }
+ static QState initial(Terminal *me,QEvt const *e)
+@@ -151,7 +146,6 @@
+ {
+     if (e->sig==RX_CHAR) receive(me,(Input const *)e);
+     else if (e->sig==REPORT) accept(me,(Output const *)e);
+-    else if (e->sig==TX_READY) transmit_byte(me);
+     else if (e->sig==TX_END) {
+         if (!next_line(me)) return Q_TRAN(&available);
+     } else return Q_SUPER(&QHsm_top);

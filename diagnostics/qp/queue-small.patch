@@ -1,0 +1,11 @@
+--- a/firmware/App/qp/terminal.c
++++ b/firmware/App/qp/terminal.c
+@@ -159,7 +159,7 @@
+ }
+ void console_start(void)
+ {
+-    static QEvtPtr queue[48];
++    static QEvtPtr queue[6];
+     BENCH_STACK(stack,240);
+     QActive_ctor(AO_Console,Q_STATE_CAST(&initial));
+     BENCH_NAME(AO_Console,"Console");

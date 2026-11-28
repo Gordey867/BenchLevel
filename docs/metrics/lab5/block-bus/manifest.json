@@ -1,0 +1,10 @@
+{
+  "mode": "block-bus",
+  "elf": "benchlevel.elf",
+  "sha256": "79f1ac29670a2a845958ca07fa451942752d89c14dbc179d8bc27c503c849ecf",
+  "source": "963d4f4eba10edee",
+  "pot_value": 512,
+  "inputs": [],
+  "inter_byte_s": 0,
+  "method": "Normal startup. One read-only query on capacity diagnostics. Passive GPIO on timing variants."
+}

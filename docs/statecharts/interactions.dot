@@ -1,0 +1,13 @@
+digraph owners {
+ graph [rankdir=TB,bgcolor=white,nodesep=.57,ranksep=.36,margin=.05];
+ node [shape=box,style=rounded,fontname="Arial",fontsize=15,margin=".14,.07"];
+ edge [fontname="Arial",fontsize=12,arrowsize=.65];
+ UART [label="USART2"]; C [label="Console"]; P [label="Plane"]; S [label="Storage"];
+ U [label="MPU6050 · ADC · CAL"]; F [label="Flash 14–15"];
+ {rank=same; UART; C;}; {rank=same; U; P;}; {rank=same; F; S;};
+ UART -> C [label="RX_CHAR, TX_READY, TX_END"];
+ C -> P [dir=both,label=" COMMAND ↓   REPORT ↑"];
+ U -> P [label="BUS_IRQ, відліки"];
+ P -> S [dir=both,label=" MEDIA_REQ ↓   MEDIA_REPLY ↑"];
+ S -> F [label="читання / запис"];
+}

@@ -1,0 +1,12 @@
+{
+  "mode": "readouts",
+  "elf": "benchlevel.elf",
+  "sha256": "72dc6ad8a09cb83f124624813a3ee1edf5c128c109319cf2ec21fd82d612a26a",
+  "source": "e540d2184e7b49e0",
+  "inputs": [
+    "QSTAT",
+    "STACK"
+  ],
+  "inter_byte_s": 0.04,
+  "method": "Read QSTAT, then STACK only following complete QSTAT."
+}

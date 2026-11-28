@@ -1,0 +1,10 @@
+{
+  "mode": "nominal-tick",
+  "elf": "benchlevel.elf",
+  "sha256": "8aa5c55cc1a97113d10df0f685e76206144048334a9739b994582979eff52e31",
+  "source": "ad5d814640a8df4f",
+  "pot_value": 341,
+  "inputs": [],
+  "inter_byte_s": 0,
+  "method": "Normal startup. One read-only query on capacity diagnostics. Passive GPIO on timing variants."
+}

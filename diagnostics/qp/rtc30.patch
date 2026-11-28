@@ -1,0 +1,11 @@
+--- a/firmware/App/qp/plane.c
++++ b/firmware/App/qp/plane.c
+@@ -58,6 +58,8 @@
+         me->tracking=true;
+     } else me->tracking=false;
+     if (l->samples!=before) {
++        uint32_t enter=board_ms();
++        while (board_ms()-enter<30U) {} /* deliberate long RTC */
+         if (me->previous_sample) {
+             uint32_t dt=(now-me->previous_sample)*1000U;
+             bench_timing_add(&me->intervals,dt);

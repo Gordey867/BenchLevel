@@ -1,0 +1,123 @@
+{
+  "ELF_sha256": "72dc6ad8a09cb83f124624813a3ee1edf5c128c109319cf2ec21fd82d612a26a",
+  "source_id": "e540d2184e7b49e0",
+  "VCD_sha256": "788534c87ecb7a45378bd87b1de9b6a301536a06d711242e6211efe8820bc42c",
+  "last_VCD_edge_ns": 72130043650,
+  "wire_uart": {
+    "D2": {
+      "bytes": 784,
+      "bad_stop": 0,
+      "sha256": "d3648836f0e6bbab3f163a1d278146ff037fb8cf2fbc5c6228117db9e1ef783b"
+    },
+    "D6": {
+      "bytes": 21,
+      "bad_stop": 0,
+      "sha256": "e2c7248d4c9cb62f02c2a5a395896c9571c53d386d8c36226a93b1f17626d420"
+    }
+  },
+  "physical_RX_to_next_PB1_transition": [
+    {
+      "command": "LIMIT 800 1500",
+      "last_stop_end_ns": 593674681,
+      "action_ns": 596997950,
+      "latency_ms": 3.323269
+    },
+    {
+      "command": "STATS",
+      "last_stop_end_ns": 1617602656,
+      "action_ns": 2014226175,
+      "latency_ms": 396.623519
+    }
+  ],
+  "PB1_transition_ns": [
+    596997950,
+    2014226175
+  ],
+  "input_thresholds": "20 ms PRD outside Flash and statistics export; one sample per command, STATS starts its export path.",
+  "events": [
+    [
+      "1",
+      "589000",
+      "591000"
+    ],
+    [
+      "2",
+      "1612000",
+      "2009000"
+    ]
+  ],
+  "ack": [
+    [
+      "1",
+      "7",
+      "1",
+      "591000"
+    ],
+    [
+      "2",
+      "2",
+      "1",
+      "2009000"
+    ]
+  ],
+  "complete_status_rows": [
+    [
+      "7",
+      "00",
+      "ERROR",
+      "0",
+      "OK"
+    ],
+    [
+      "507",
+      "00",
+      "ERROR",
+      "0",
+      "BAD_ID"
+    ],
+    [
+      "1007",
+      "00",
+      "ERROR",
+      "0",
+      "BAD_ID"
+    ],
+    [
+      "1507",
+      "68",
+      "ERROR",
+      "0",
+      "TIMEOUT"
+    ]
+  ],
+  "last_tx": "=1365 adc_ok=1 seq=0 err=TIMEOUT errors=2 nv=0 phase=0\r\nACK n=2 cmd=2 ok=1 t_us=2009000\r\nEVT n=2 rx_us=1612000 act_us=2009000 resolution_us=1000\r\nSTAT name=control n=47502 timing=unavailable reso",
+  "boot_count": 1,
+  "fatal_count": 0,
+  "received_first_stats_row": true,
+  "received_final_stats_row": false,
+  "host_collector": {
+    "scenario": "SHORT",
+    "valid_continuous_interval": false,
+    "functional_errors": [],
+    "fatal": null,
+    "expected_fatal": "",
+    "start_utc": "2026-11-26T21:33:58.979598+00:00",
+    "end_utc": "2026-11-26T21:34:32.319823+00:00",
+    "host_elapsed_s": 33.34019608300878,
+    "test_terminal_line": "",
+    "s2_readonly_storage": false,
+    "mcu_start_ms": 7,
+    "mcu_end_ms": null,
+    "mcu_elapsed_ms": null,
+    "boot_count": 1,
+    "telemetry_count": 4,
+    "stage": "run",
+    "error": "RuntimeError('no new MCU telemetry for30hostsec')",
+    "elf": "benchlevel.elf",
+    "elf_sha256": "72dc6ad8a09cb83f124624813a3ee1edf5c128c109319cf2ec21fd82d612a26a",
+    "uart_sha256": "831232639733d4c320713a2e1aece4e4037e7f87544979efb9ee1c5d6b6cf478",
+    "bytes": 704,
+    "required_ms": 20000,
+    "native_vcd_validation": "pending; native Stop/export required"
+  }
+}

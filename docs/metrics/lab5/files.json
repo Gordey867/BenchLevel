@@ -1,0 +1,90 @@
+[
+  {
+    "path": "docs/captures/lab5/LIMIT-STATS.vcd.gz",
+    "sha256": "7ad31e0af421b21c34155dd60a80422ea778a649605733bce904b5b99485aa7d"
+  },
+  {
+    "path": "docs/captures/lab5/initial-S3.vcd.gz",
+    "sha256": "c77e73ef784ec6e046575a13096a91e3a0791bd9508e21ad693462fe42bd3090"
+  },
+  {
+    "path": "docs/captures/lab5/nominal-tick.vcd.gz",
+    "sha256": "e7fbef4f30e4c2aca62cfe96f67c2b6ba8e04deee4f521f5074a6d2d918419e6"
+  },
+  {
+    "path": "docs/metrics/lab5/LIMIT-STATS/D2-uart.raw",
+    "sha256": "d3648836f0e6bbab3f163a1d278146ff037fb8cf2fbc5c6228117db9e1ef783b"
+  },
+  {
+    "path": "docs/metrics/lab5/LIMIT-STATS/D6-uart.raw",
+    "sha256": "e2c7248d4c9cb62f02c2a5a395896c9571c53d386d8c36226a93b1f17626d420"
+  },
+  {
+    "path": "docs/metrics/lab5/LIMIT-STATS/uart.raw",
+    "sha256": "831232639733d4c320713a2e1aece4e4037e7f87544979efb9ee1c5d6b6cf478"
+  },
+  {
+    "path": "docs/metrics/lab5/block-bus/serial.raw",
+    "sha256": "5ec4472a10ccfbe6599fa2c5aeca4aa13d785b5a91da643b503116d26e471c27"
+  },
+  {
+    "path": "docs/metrics/lab5/image/benchlevel.bin",
+    "sha256": "e73ae6e3808d17ee90a8577cae674946264b8e63f045b436cf526d09dcabca75"
+  },
+  {
+    "path": "docs/metrics/lab5/image/benchlevel.elf",
+    "sha256": "72dc6ad8a09cb83f124624813a3ee1edf5c128c109319cf2ec21fd82d612a26a"
+  },
+  {
+    "path": "docs/metrics/lab5/image/benchlevel.hex",
+    "sha256": "42e4a0ca3c89c2ad7f0763e88b484572781565ff49218a1c0d34ec4ecb6d052d"
+  },
+  {
+    "path": "docs/metrics/lab5/image/benchlevel.map",
+    "sha256": "ad89f5216218d4c51d9145dd38c4b03b7a962fd4bbf20f1fc4ac5ef47adaef8e"
+  },
+  {
+    "path": "docs/metrics/lab5/initial-S3/D2-uart.raw",
+    "sha256": "8c7e586b533b87f77fbe9fbac61de5f564f4f1a307afd4d4b9e2b3276ba09637"
+  },
+  {
+    "path": "docs/metrics/lab5/initial-S3/D6-uart.raw",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docs/metrics/lab5/initial-S3/uart.raw",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docs/metrics/lab5/nominal-tick/RX.raw",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docs/metrics/lab5/nominal-tick/TX.raw",
+    "sha256": "8c7e586b533b87f77fbe9fbac61de5f564f4f1a307afd4d4b9e2b3276ba09637"
+  },
+  {
+    "path": "docs/metrics/lab5/nominal-tick/serial.raw",
+    "sha256": "09d8d3d4c80639d2658c2b5ff9fa3894500b2ec5fdb887fc4b8a1d61922c9b09"
+  },
+  {
+    "path": "docs/metrics/lab5/pool-small/serial.raw",
+    "sha256": "b10d86b102376b921524266f3da13eac92a7468a45379e60855c32f1040334cf"
+  },
+  {
+    "path": "docs/metrics/lab5/queue-small/serial.raw",
+    "sha256": "8026dc6eb70b539fd85116717c742d02c898fbb4c9eb38ee5dc835c23b0e0388"
+  },
+  {
+    "path": "docs/metrics/lab5/queue-wire/serial.raw",
+    "sha256": "b065d33e34aa78cadb247fe79d527f7f18b515854957eccfcd09673d073ed9b2"
+  },
+  {
+    "path": "docs/metrics/lab5/readouts/serial.raw",
+    "sha256": "a017902211a297a9ea2c1f85d26c31774132dcc2cd4058bddcacef790c06ea1d"
+  },
+  {
+    "path": "docs/metrics/lab5/tick200/serial.raw",
+    "sha256": "f202078bef0cd17b43fd1e640e1359538c211a40425353c2e257e73bc37fe55d"
+  }
+]

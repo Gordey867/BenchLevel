@@ -1,0 +1,15 @@
+{
+  "returncode": 0,
+  "n": 30,
+  "case": "storage-block-storage",
+  "reaction_ticks": {
+    "min": 5,
+    "median": 5.0,
+    "max": 5
+  },
+  "commit_ticks": {
+    "min": 95,
+    "median": 95.0,
+    "max": 95
+  }
+}

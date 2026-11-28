@@ -1,0 +1,14 @@
+[
+  {
+    "host_s": 1.9977790000266396,
+    "latest_mcu_ms": 507,
+    "command": "LIMIT 800 1500",
+    "bytes_hex": "4c494d49542038303020313530300a"
+  },
+  {
+    "host_s": 3.023957083001733,
+    "latest_mcu_ms": 1507,
+    "command": "STATS",
+    "bytes_hex": "53544154530a"
+  }
+]

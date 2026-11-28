@@ -1,0 +1,15 @@
+{
+  "returncode": 0,
+  "n": 30,
+  "case": "bus-block-bus",
+  "reaction_ticks": {
+    "min": 5,
+    "median": 5.0,
+    "max": 5
+  },
+  "commit_ticks": {
+    "min": 0,
+    "median": 0.0,
+    "max": 0
+  }
+}

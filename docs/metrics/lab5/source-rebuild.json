@@ -1,0 +1,17 @@
+{
+  "code": 0,
+  "files": {
+    "bin": {
+      "sha256": "e73ae6e3808d17ee90a8577cae674946264b8e63f045b436cf526d09dcabca75",
+      "identical_to_delivered": true
+    },
+    "elf": {
+      "sha256": "72dc6ad8a09cb83f124624813a3ee1edf5c128c109319cf2ec21fd82d612a26a",
+      "identical_to_delivered": true
+    },
+    "hex": {
+      "sha256": "42e4a0ca3c89c2ad7f0763e88b484572781565ff49218a1c0d34ec4ecb6d052d",
+      "identical_to_delivered": true
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "tick200",
+  "elf": "benchlevel.elf",
+  "sha256": "4f2193b0eade52d52362525c80c47052a5df57a37bc2f04b0b4ebf26cbf69a9f",
+  "source": "72143cbd786a4c4f",
+  "pot_value": 341,
+  "inputs": [],
+  "inter_byte_s": 0,
+  "method": "Normal startup. One read-only query on capacity diagnostics. Passive GPIO on timing variants."
+}

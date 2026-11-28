@@ -1,0 +1,11 @@
+--- a/firmware/App/qp/plane.c
++++ b/firmware/App/qp/plane.c
+@@ -206,7 +206,7 @@
+ static QState operating(Plane *me,QEvt const *e)
+ {
+     switch (e->sig) {
+-    case BUS_IRQ: board_bus_service(); return Q_HANDLED();
++    case BUS_IRQ: vTaskDelay(pdMS_TO_TICKS(5)); board_bus_service(); return Q_HANDLED();
+     case STATS_ROW:
+     case COMMAND: command(me,(Input const *)e); return Q_HANDLED();
+     case MEDIA_REPLY: media_reply(me,(MediaEvent const *)e); return Q_HANDLED();

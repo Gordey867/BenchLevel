@@ -1,0 +1,1 @@
+PASS register model: 14-byte read, concurrent busy, two-byte write, NACK, timeout and WHO_AM_I recovery

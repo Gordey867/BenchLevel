@@ -1,0 +1,21 @@
+{
+  "level": "ARM ELF, vector and load-image validation",
+  "flash": 28280,
+  "app_capacity": 28672,
+  "highest_loaded": "0x8006e77",
+  "vectors": {
+    "Reset_Handler": "0x8006521",
+    "SVC_Handler": "0x8006501",
+    "PendSV_Handler": "0x80064b1",
+    "SysTick_Handler": "0x8003b51",
+    "I2C1_IRQHandler": "0x8003a59",
+    "USART2_IRQHandler": "0x8003791"
+  },
+  "initial_msp": "0x20003000",
+  "sha256": {
+    "benchlevel.bin": "e73ae6e3808d17ee90a8577cae674946264b8e63f045b436cf526d09dcabca75",
+    "benchlevel.hex": "42e4a0ca3c89c2ad7f0763e88b484572781565ff49218a1c0d34ec4ecb6d052d",
+    "benchlevel.elf": "72dc6ad8a09cb83f124624813a3ee1edf5c128c109319cf2ec21fd82d612a26a",
+    "benchlevel.map": "ad89f5216218d4c51d9145dd38c4b03b7a962fd4bbf20f1fc4ac5ef47adaef8e"
+  }
+}

@@ -1,0 +1,28 @@
+--- a/firmware/App/qp/plane.c
++++ b/firmware/App/qp/plane.c
+@@ -140,7 +140,10 @@
+     case CMD_LIMIT: ok=level_limits(l,in->x,in->y); break;
+     case CMD_POT: l->fixed_limits=false; l->candidate_set=false; break;
+     case CMD_PERIOD: me->control.sample_period=in->x; me->control.last_request=now; break;
+-    case CMD_PROBE: me->control.pending_command='n'; break;
++    case CMD_PROBE: {
++        static const QEvt start_load=QEVT_INITIALIZER(START_IO);
++        QACTIVE_POST(AO_Plane,&start_load,0);
++        } me->control.pending_command='n'; break;
+     case CMD_RESET:
+         me->owner_requests=me->owner_wait_max=0;
+         memset(&me->intervals,0,sizeof(me->intervals)); memset(me->timing,0,sizeof(me->timing));
+@@ -207,6 +210,13 @@
+ {
+     switch (e->sig) {
+     case BUS_IRQ: board_bus_service(); return Q_HANDLED();
++    case START_IO: {
++        static const QEvt again=QEVT_INITIALIZER(START_IO);
++        static uint32_t began;
++        if (!began) began=board_ms();
++        if (board_ms()-began<250U) QACTIVE_POST(AO_Plane,&again,0);
++        return Q_HANDLED();
++    }
+     case STATS_ROW:
+     case COMMAND: command(me,(Input const *)e); return Q_HANDLED();
+     case MEDIA_REPLY: media_reply(me,(MediaEvent const *)e); return Q_HANDLED();

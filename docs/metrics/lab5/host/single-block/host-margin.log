@@ -1,0 +1,289 @@
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from firmware/product.h:3,
+                 from /fixture/machines.c:1:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+/fixture/machines.c: In function 'vApplicationTickHook':
+/fixture/machines.c:103:16: warning: unused variable 'woken' [-Wunused-variable]
+  103 |     BaseType_t woken=pdFALSE;
+      |                ^~~~~
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from firmware/product.h:3,
+                 from firmware/plane.c:1:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from firmware/product.h:3,
+                 from firmware/storage.c:1:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from firmware/product.h:3,
+                 from firmware/terminal.c:1:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from qpc-v8.1.6/src/qf/qep_hsm.c:30:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from qpc-v8.1.6/src/qf/qf_act.c:30:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from qpc-v8.1.6/src/qf/qf_qact.c:30:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from qpc-v8.1.6/src/qf/qf_time.c:30:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from qpc-v8.1.6/src/qf/qf_dyn.c:30:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from qpc-v8.1.6/src/qf/qf_mem.c:30:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from qpc-v8.1.6/ports/freertos/qp_port.h:70,
+                 from qpc-v8.1.6/ports/freertos/qf_port.c:30:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from /base/firmware/Middlewares/FreeRTOS/tasks.c:39:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from /base/firmware/Middlewares/FreeRTOS/queue.c:37:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from /base/firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from /base/firmware/Middlewares/FreeRTOS/list.c:37:
+host/rtos/portmacro.h:144: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64:
+/base/firmware/Platform/FreeRTOSConfig.h:41: note: this is the location of the previous definition
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+host/rtos/portmacro.h:145: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: note: this is the location of the previous definition
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+In file included from host/rtos/../../firmware/FreeRTOSConfig.h:3,
+                 from host/rtos/FreeRTOSConfig.h:1,
+                 from /base/firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:64,
+                 from host/rtos/port.c:75:
+/base/firmware/Platform/FreeRTOSConfig.h:41: warning: "portCONFIGURE_TIMER_FOR_RUN_TIME_STATS" redefined
+   41 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
+      | 
+In file included from host/rtos/port.c:52:
+host/rtos/portmacro.h:144: note: this is the location of the previous definition
+  144 | #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()    /* no-op */
+      | 
+/base/firmware/Platform/FreeRTOSConfig.h:42: warning: "portGET_RUN_TIME_COUNTER_VALUE" redefined
+   42 | #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
+      | 
+host/rtos/portmacro.h:145: note: this is the location of the previous definition
+  145 | #define portGET_RUN_TIME_COUNTER_VALUE()            ulPortGetRunTime()
+      | 
+PASS accepted=1 refused=1 observed=0 input_free_before=1 input_free_after=1 console_after=0

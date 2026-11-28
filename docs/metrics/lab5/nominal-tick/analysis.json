@@ -1,0 +1,142 @@
+{
+  "mode": "nominal-tick",
+  "elf": "8aa5c55cc1a97113d10df0f685e76206144048334a9739b994582979eff52e31",
+  "vcd_sha256": "37121d2ad938f7e58e9c0aceb7fcb1810fd47ca2f38044fb7eabaaefb689b4b4",
+  "capture_end_ns": 16537740675,
+  "TX": {
+    "n": 2039,
+    "framing_errors": 0,
+    "sha256": "8c7e586b533b87f77fbe9fbac61de5f564f4f1a307afd4d4b9e2b3276ba09637"
+  },
+  "RX": {
+    "n": 0,
+    "framing_errors": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "source_seen": true,
+  "wire_inputs": "",
+  "boots": 2,
+  "fatals": [
+    "FATAL qf_dyn id=630",
+    "FATAL qf_dyn id=630"
+  ],
+  "qstat": [],
+  "last_telemetry_ms": [
+    1007
+  ],
+  "adc_limits": [
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ],
+    [
+      2000,
+      2000,
+      1365
+    ]
+  ],
+  "PA5": {
+    "edges": 134,
+    "first_ns": [
+      129892675,
+      254903000,
+      379894975,
+      504900300,
+      629889025,
+      754895575,
+      879884300,
+      1004890375,
+      1129878600,
+      1254885175,
+      1379873900,
+      1504879975
+    ],
+    "interval_ns": {
+      "n": 133,
+      "minimum": 4382025,
+      "mean": 123222127.81954888,
+      "maximum": 125465650
+    },
+    "within_tick_window": {
+      "n": 15,
+      "minimum": 124988200,
+      "mean": 124998708.33333333,
+      "maximum": 125010325
+    }
+  },
+  "PA10": {
+    "start_ns": 11661150,
+    "end_ns": 2011661150,
+    "count": 2000,
+    "period_ns": {
+      "n": 1999,
+      "minimum": 943725,
+      "mean": 999979.1645822912,
+      "maximum": 1056300
+    },
+    "pulse_width_ns": {
+      "n": 2000,
+      "minimum": 71250,
+      "mean": 92900.125,
+      "maximum": 132700
+    },
+    "fraction": 0.092900125,
+    "interpretation": "Time from immediately before to after xPortSysTickHandler, including any intervening preemption; not isolated QP hook CPU."
+  }
+}

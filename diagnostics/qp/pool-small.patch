@@ -1,0 +1,11 @@
+--- a/firmware/App/qp/board_ao.c
++++ b/firmware/App/qp/board_ao.c
+@@ -5,7 +5,7 @@
+ #include "perf.h"
+ #include <string.h>
+ 
+-static QF_MPOOL_EL(Input) inputs[52];
++static QF_MPOOL_EL(Input) inputs[5];
+ static QF_MPOOL_EL(Output) messages[8];
+ _Static_assert(sizeof(MediaEvent)<=sizeof(Output),"media pool capacity");
+ static const QEvt start=QEVT_INITIALIZER(START_IO),sent=QEVT_INITIALIZER(TX_END),ready=QEVT_INITIALIZER(TX_READY);

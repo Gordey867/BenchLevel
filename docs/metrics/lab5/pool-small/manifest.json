@@ -1,0 +1,12 @@
+{
+  "mode": "pool-small",
+  "elf": "benchlevel.elf",
+  "sha256": "083efbfc69418f461dfc5d0bb46aabe818a9a60b4446afc3330a87f8861d8c24",
+  "source": "9117684e1b5e07a3",
+  "pot_value": 1023,
+  "inputs": [
+    "QSTAT"
+  ],
+  "inter_byte_s": 0.06,
+  "method": "Normal startup. One read-only query on capacity diagnostics. Passive GPIO on timing variants."
+}

@@ -1,0 +1,10 @@
+--- a/firmware/App/qp/storage.c
++++ b/firmware/App/qp/storage.c
+@@ -49,6 +49,7 @@
+     case Q_ENTRY_SIG: QTimeEvt_armX(&me->step,1,1); return Q_HANDLED();
+     case Q_EXIT_SIG: (void)QTimeEvt_disarm(&me->step); return Q_HANDLED();
+     case MEDIA_STEP:
++        vTaskDelay(pdMS_TO_TICKS(5)); /* isolated diagnostic */
+         if (board_media_step(&me->journal)) { notify(me,0,true); return Q_TRAN(&idle); }
+         return Q_HANDLED();
+     case MEDIA_REQ: {
