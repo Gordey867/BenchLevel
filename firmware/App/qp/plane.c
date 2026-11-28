@@ -12,6 +12,7 @@ typedef struct {
     uint32_t missed, late, commands, media_seq, media_phase, owner_wait_max,owner_requests;
     int32_t jitter_min, jitter_max;
     BenchTiming intervals, timing[8];
+    uint32_t telemetry_dropped;
     bool tracking,boot_reported;
     LevelState reported;
 } Plane;
@@ -69,9 +70,13 @@ static void service(Plane *me)
     }
     board_led(level_led(l,now));
     if (now-me->last_log>=500U || me->reported!=l->state) {
-        Output *out=reply(0,0);
-        status(me,out,now);
-        output_send(out); ++me->timing[4].count;
+        /* Telemetry is replaceable. Keep capacity for commands and storage replies. */
+        Output *out=Q_NEW_X(Output,2,REPORT);
+        if (out) {
+            out->serial=0; out->stamp=0; out->acted=now*1000U;
+            status(me,out,now);
+            output_send(out); ++me->timing[4].count;
+        } else ++me->telemetry_dropped;
         me->last_log=now;
         me->reported=l->state;
     }
@@ -98,8 +103,8 @@ static void stats(Plane *me,Output *out,unsigned row)
         bench_format(out->text,sizeof(out->text),"OWNER resource=flash requests=%lu max_ms=%lu resolution_ms=1\r\n",(unsigned long)me->owner_requests,(unsigned long)me->owner_wait_max);
     } else if (row==11) {
         extern uint32_t adc_timeouts,adc_service_max;
-        bench_format(out->text,sizeof(out->text),"COUNTERS loop_skip=%lu command_late=%lu adc_timeouts=%lu adc_service_max_ms=%lu command_resolution_us=1000\r\n",
-            (unsigned long)me->missed,(unsigned long)me->late,(unsigned long)adc_timeouts,(unsigned long)adc_service_max);
+        bench_format(out->text,sizeof(out->text),"COUNTERS loop_skip=%lu command_late=%lu adc_timeouts=%lu adc_service_max_ms=%lu command_resolution_us=1000 telemetry_drop=%lu\r\n",
+            (unsigned long)me->missed,(unsigned long)me->late,(unsigned long)adc_timeouts,(unsigned long)adc_service_max,(unsigned long)me->telemetry_dropped);
     }
 }
 static void command(Plane *me,Input const *in)

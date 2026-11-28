@@ -4,3 +4,4 @@ cc -std=c11 -Wall -Wextra -Werror -O1 -g -fsanitize=address,undefined -fno-omit-
 ./host/build/domain
 sh host/build-ao.sh
 sh host/build-kernel.sh
+sh host/bus-check/run.sh

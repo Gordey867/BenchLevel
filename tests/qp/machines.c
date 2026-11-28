@@ -132,6 +132,9 @@ int main(void)
     expect(issue("CAL"),"cmd=3 ok=1"); advance(1150);
     expect(issue("STATUS"),"state=LEVEL"); advance(350);
     expect(issue("LIMIT 1300 3700"),"cmd=7 ok=1");
+    size_t adjacent_stats=issue("STATS");
+    expect(adjacent_stats,"cmd=2 ok=1");
+    expect(adjacent_stats,"OWNER resource=flash");
     expect(issue("STATUS"),"limx=1300 limy=3700");
     expect(issue("SAVE"),"cmd=4 ok=1");
     expect(issue("LOAD"),"cmd=5 ok=0");
