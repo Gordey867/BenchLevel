@@ -1,0 +1,15 @@
+{
+  "stage": "finish",
+  "error": null,
+  "first_post_resume_ms": 8618,
+  "last_mcu_ms": 3764759,
+  "mcu_start_ms": 146759,
+  "mcu_end_ms": 3756759,
+  "mcu_elapsed_ms": 3610000,
+  "utc_end": "2026-11-01T09:35:21.004110+00:00",
+  "host_elapsed_s": 3757.642395959003,
+  "wall_elapsed_s": 3757.648810148239,
+  "bytes": 983189,
+  "sha256": "79dc76d50ef2ececea51d357b707b64744993f0c60047055cfa51636196c7472",
+  "note": "VCD independent verification pending"
+}

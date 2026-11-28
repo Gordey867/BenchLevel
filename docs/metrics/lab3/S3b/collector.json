@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-11-01T09:50:11.380208+00:00",
+  "ended_utc": "2026-11-01T09:50:56.426321+00:00",
+  "host_elapsed_s": 45.04607004101854,
+  "raw_bytes": 18202,
+  "raw_sha256": "070e27fe8f9fff04f4f5a287b5dad0a4551359ecdde548a83eb7544b36609c8c",
+  "error": null,
+  "events_sent": 35,
+  "caveat": "Only VCD can establish overlap, physical event and response; no claim based on host schedule."
+}

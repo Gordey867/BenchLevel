@@ -1,0 +1,317 @@
+{
+  "interval_ns": [
+    21737421950,
+    21848697880
+  ],
+  "unique_rx": 30,
+  "action_toggles": 30,
+  "evt_count": 30,
+  "overlap_pairs": 25,
+  "latency_ms": {
+    "min": 100.75832,
+    "mean": 313.720794,
+    "max": 527.514245
+  },
+  "pairs": [
+    {
+      "index": 1,
+      "rx_end_ns": 21750882330,
+      "action_ns": 21851640650,
+      "event_n": 5,
+      "event_act_us": 21848000,
+      "overlap": true,
+      "latency_ms": 100.75832,
+      "event_action_offset_ms": 3.6406500000011874
+    },
+    {
+      "index": 2,
+      "rx_end_ns": 21751490480,
+      "action_ns": 21872781175,
+      "event_n": 6,
+      "event_act_us": 21870000,
+      "overlap": true,
+      "latency_ms": 121.290695,
+      "event_action_offset_ms": 2.7811750000000757
+    },
+    {
+      "index": 3,
+      "rx_end_ns": 21752098630,
+      "action_ns": 21893777475,
+      "event_n": 7,
+      "event_act_us": 21891000,
+      "overlap": true,
+      "latency_ms": 141.678845,
+      "event_action_offset_ms": 2.777474999998958
+    },
+    {
+      "index": 4,
+      "rx_end_ns": 21759682405,
+      "action_ns": 21915004525,
+      "event_n": 8,
+      "event_act_us": 21912000,
+      "overlap": true,
+      "latency_ms": 155.32212,
+      "event_action_offset_ms": 3.004525000000285
+    },
+    {
+      "index": 5,
+      "rx_end_ns": 21760290555,
+      "action_ns": 21935776850,
+      "event_n": 9,
+      "event_act_us": 21933000,
+      "overlap": true,
+      "latency_ms": 175.486295,
+      "event_action_offset_ms": 2.776849999998376
+    },
+    {
+      "index": 6,
+      "rx_end_ns": 21760898705,
+      "action_ns": 21956789925,
+      "event_n": 10,
+      "event_act_us": 21954000,
+      "overlap": true,
+      "latency_ms": 195.89122,
+      "event_action_offset_ms": 2.789925000000949
+    },
+    {
+      "index": 7,
+      "rx_end_ns": 21768082505,
+      "action_ns": 21977785475,
+      "event_n": 11,
+      "event_act_us": 21975000,
+      "overlap": true,
+      "latency_ms": 209.70297,
+      "event_action_offset_ms": 2.785475000000588
+    },
+    {
+      "index": 8,
+      "rx_end_ns": 21768690655,
+      "action_ns": 21998782800,
+      "event_n": 12,
+      "event_act_us": 21996000,
+      "overlap": true,
+      "latency_ms": 230.092145,
+      "event_action_offset_ms": 2.7828000000008615
+    },
+    {
+      "index": 9,
+      "rx_end_ns": 21775582530,
+      "action_ns": 22021780800,
+      "event_n": 13,
+      "event_act_us": 22019000,
+      "overlap": true,
+      "latency_ms": 246.19827,
+      "event_action_offset_ms": 2.780800000000454
+    },
+    {
+      "index": 10,
+      "rx_end_ns": 21776190680,
+      "action_ns": 22042784125,
+      "event_n": 14,
+      "event_act_us": 22040000,
+      "overlap": true,
+      "latency_ms": 266.593445,
+      "event_action_offset_ms": 2.784124999998312
+    },
+    {
+      "index": 11,
+      "rx_end_ns": 21776798830,
+      "action_ns": 22064904650,
+      "event_n": 15,
+      "event_act_us": 22062000,
+      "overlap": true,
+      "latency_ms": 288.10582,
+      "event_action_offset_ms": 2.9046500000004016
+    },
+    {
+      "index": 12,
+      "rx_end_ns": 21783882630,
+      "action_ns": 22085785225,
+      "event_n": 16,
+      "event_act_us": 22083000,
+      "overlap": true,
+      "latency_ms": 301.902595,
+      "event_action_offset_ms": 2.7852249999996275
+    },
+    {
+      "index": 13,
+      "rx_end_ns": 21784490780,
+      "action_ns": 22106785300,
+      "event_n": 17,
+      "event_act_us": 22104000,
+      "overlap": true,
+      "latency_ms": 322.29452,
+      "event_action_offset_ms": 2.785299999999552
+    },
+    {
+      "index": 14,
+      "rx_end_ns": 21785098955,
+      "action_ns": 22127782850,
+      "event_n": 18,
+      "event_act_us": 22125000,
+      "overlap": true,
+      "latency_ms": 342.683895,
+      "event_action_offset_ms": 2.7828499999995984
+    },
+    {
+      "index": 15,
+      "rx_end_ns": 21792382655,
+      "action_ns": 22148783675,
+      "event_n": 19,
+      "event_act_us": 22146000,
+      "overlap": true,
+      "latency_ms": 356.40102,
+      "event_action_offset_ms": 2.783674999998766
+    },
+    {
+      "index": 16,
+      "rx_end_ns": 21792990805,
+      "action_ns": 22171786175,
+      "event_n": 20,
+      "event_act_us": 22169000,
+      "overlap": true,
+      "latency_ms": 378.79537,
+      "event_action_offset_ms": 2.7861750000010943
+    },
+    {
+      "index": 17,
+      "rx_end_ns": 21826483055,
+      "action_ns": 22192786750,
+      "event_n": 21,
+      "event_act_us": 22190000,
+      "overlap": true,
+      "latency_ms": 366.303695,
+      "event_action_offset_ms": 2.7867499999993015
+    },
+    {
+      "index": 18,
+      "rx_end_ns": 21827091205,
+      "action_ns": 22214903025,
+      "event_n": 22,
+      "event_act_us": 22212000,
+      "overlap": true,
+      "latency_ms": 387.81182,
+      "event_action_offset_ms": 2.903024999999616
+    },
+    {
+      "index": 19,
+      "rx_end_ns": 21827699355,
+      "action_ns": 22235788350,
+      "event_n": 23,
+      "event_act_us": 22233000,
+      "overlap": true,
+      "latency_ms": 408.088995,
+      "event_action_offset_ms": 2.7883499999989
+    },
+    {
+      "index": 20,
+      "rx_end_ns": 21834348855,
+      "action_ns": 22256786425,
+      "event_n": 24,
+      "event_act_us": 22254000,
+      "overlap": true,
+      "latency_ms": 422.43757,
+      "event_action_offset_ms": 2.7864249999984168
+    },
+    {
+      "index": 21,
+      "rx_end_ns": 21834957005,
+      "action_ns": 22277786475,
+      "event_n": 25,
+      "event_act_us": 22275000,
+      "overlap": true,
+      "latency_ms": 442.82947,
+      "event_action_offset_ms": 2.7864750000007916
+    },
+    {
+      "index": 22,
+      "rx_end_ns": 21835565155,
+      "action_ns": 22298784550,
+      "event_n": 26,
+      "event_act_us": 22296000,
+      "overlap": true,
+      "latency_ms": 463.219395,
+      "event_action_offset_ms": 2.7845500000003085
+    },
+    {
+      "index": 23,
+      "rx_end_ns": 21836173330,
+      "action_ns": 22321788300,
+      "event_n": 27,
+      "event_act_us": 22319000,
+      "overlap": true,
+      "latency_ms": 485.61497,
+      "event_action_offset_ms": 2.788300000000163
+    },
+    {
+      "index": 24,
+      "rx_end_ns": 21836781480,
+      "action_ns": 22342783625,
+      "event_n": 28,
+      "event_act_us": 22340000,
+      "overlap": true,
+      "latency_ms": 506.002145,
+      "event_action_offset_ms": 2.783625000000029
+    },
+    {
+      "index": 25,
+      "rx_end_ns": 21837389655,
+      "action_ns": 22364903900,
+      "event_n": 29,
+      "event_act_us": 22362000,
+      "overlap": true,
+      "latency_ms": 527.514245,
+      "event_action_offset_ms": 2.9039000000011583
+    },
+    {
+      "index": 26,
+      "rx_end_ns": 21850709705,
+      "action_ns": 22385788225,
+      "event_n": 30,
+      "event_act_us": 22383000,
+      "overlap": false,
+      "latency_ms": 535.07852,
+      "event_action_offset_ms": 2.7882250000002387
+    },
+    {
+      "index": 27,
+      "rx_end_ns": 21851317880,
+      "action_ns": 22406781050,
+      "event_n": 31,
+      "event_act_us": 22404000,
+      "overlap": false,
+      "latency_ms": 555.46317,
+      "event_action_offset_ms": 2.7810500000014144
+    },
+    {
+      "index": 28,
+      "rx_end_ns": 21851926030,
+      "action_ns": 22427782100,
+      "event_n": 32,
+      "event_act_us": 22425000,
+      "overlap": false,
+      "latency_ms": 575.85607,
+      "event_action_offset_ms": 2.782100000000355
+    },
+    {
+      "index": 29,
+      "rx_end_ns": 21852534180,
+      "action_ns": 22448782925,
+      "event_n": 33,
+      "event_act_us": 22446000,
+      "overlap": false,
+      "latency_ms": 596.248745,
+      "event_action_offset_ms": 2.7829249999995227
+    },
+    {
+      "index": 30,
+      "rx_end_ns": 21853142355,
+      "action_ns": 22471782425,
+      "event_n": 34,
+      "event_act_us": 22469000,
+      "overlap": false,
+      "latency_ms": 618.64007,
+      "event_action_offset_ms": 2.78242500000124
+    }
+  ]
+}

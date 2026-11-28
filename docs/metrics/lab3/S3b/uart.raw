@@ -1,0 +1,183 @@
+t=7618 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=151 err=OK errors=0 nv=0 phase=0
+t=8118 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=161 err=OK errors=0 nv=0 phase=0
+t=8618 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=171 err=OK errors=0 nv=0 phase=0
+t=9118 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=181 err=OK errors=0 nv=0 phase=0
+VERSION git=76ba62a2b1e5-candidate source=156cce9152e16852
+EVT n=1 rx_us=9606000 act_us=9607000 resolution_us=1000
+t=9621 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=191 err=OK errors=0 nv=0 phase=0
+t=10121 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=201 err=OK errors=0 nv=0 phase=0
+t=10621 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=211 err=OK errors=0 nv=0 phase=0
+t=11121 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=221 err=OK errors=0 nv=0 phase=0
+t=11621 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=231 err=OK errors=0 nv=0 phase=0
+t=12121 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=241 err=OK errors=0 nv=0 phase=0
+t=12621 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=251 err=OK errors=0 nv=0 phase=0
+t=13121 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=261 err=OK errors=0 nv=0 phase=0
+t=13621 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=271 err=OK errors=0 nv=0 phase=0
+t=14121 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=281 err=OK errors=0 nv=0 phase=0
+t=14621 id=68 state=UNCAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=291 err=OK errors=0 nv=0 phase=0
+ACK n=2 cmd=3 ok=1 t_us=14649000
+EVT n=2 rx_us=14648000 act_us=14649000 resolution_us=1000
+t=14661 id=68 state=CAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=292 err=OK errors=0 nv=0 phase=0
+t=15161 id=68 state=CAL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=302 err=OK errors=0 nv=0 phase=0
+t=15609 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=311 err=OK errors=0 nv=0 phase=0
+t=16109 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=321 err=OK errors=0 nv=0 phase=0
+t=16609 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=331 err=OK errors=0 nv=0 phase=0
+t=17109 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=341 err=OK errors=0 nv=0 phase=0
+t=17609 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=351 err=OK errors=0 nv=0 phase=0
+t=18109 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=361 err=OK errors=0 nv=0 phase=0
+t=18609 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=371 err=OK errors=0 nv=0 phase=0
+ACK n=3 cmd=11 ok=1 t_us=18691000
+EVT n=3 rx_us=18690000 act_us=18691000 resolution_us=1000
+t=19109 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=381 err=OK errors=0 nv=0 phase=0
+t=19609 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=391 err=OK errors=0 nv=0 phase=0
+t=20109 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=401 err=OK errors=0 nv=0 phase=0
+t=20609 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=411 err=OK errors=0 nv=0 phase=0
+t=21109 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=421 err=OK errors=0 nv=0 phase=0
+t=21609 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=431 err=OK errors=0 nv=0 phase=0
+ACK n=4 cmd=2 ok=1 t_us=21724000
+EVT n=4 rx_us=21723000 act_us=21724000 resolution_us=1000
+STAT name=control n=2977 timing=unavailable resolution_us=1000
+STAT name=adc n=2984 timing=unavailable resolution_us=1000
+STAT name=command n=2992 timing=unavailable resolution_us=1000
+STAT name=flash n=0 timing=unavailable resolution_us=1000
+STAT name=telemetry n=3005 timing=unavailable resolution_us=1000
+STAT name=loop_body n=3013 timing=unavailable resolution_us=1000
+STAT name=loop_period n=3020 timing=unavailable resolution_us=1000
+STAT name=command_latency n=2 timing=unavailable resolution_us=1000
+SAMPLE n=61 min_us=50000 avg_us=50000 max_us=50000 jitter_min=0 jitter_max=0 skipped=0 late_ms=0 resolution_us=1000
+RESOURCE t_ms=21809 load_permille=unavailable stack=688 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=4 tx_lost=0
+RXDIAG arm=163 ok=163 fail=0 bytes=162 status=0 state=34 abort_fail=0 pending=0
+COUNTERS loop_skip=72 command_late=0 adc_timeouts=0 adc_service_max_ms=1 command_resolution_us=1000
+t=21847 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=435 err=OK errors=0 nv=0 phase=0
+EVT n=5 rx_us=21749000 act_us=21848000 resolution_us=1000
+t=21869 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=436 err=OK errors=0 nv=0 phase=0
+EVT n=6 rx_us=21749000 act_us=21870000 resolution_us=1000
+t=21890 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=436 err=OK errors=0 nv=0 phase=0
+EVT n=7 rx_us=21750000 act_us=21891000 resolution_us=1000
+t=21909 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=437 err=OK errors=0 nv=0 phase=0
+EVT n=8 rx_us=21757000 act_us=21912000 resolution_us=1000
+t=21932 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=437 err=OK errors=0 nv=0 phase=0
+EVT n=9 rx_us=21758000 act_us=21933000 resolution_us=1000
+t=21953 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=437 err=OK errors=0 nv=0 phase=0
+EVT n=10 rx_us=21759000 act_us=21954000 resolution_us=1000
+t=21974 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=438 err=OK errors=0 nv=0 phase=0
+EVT n=11 rx_us=21766000 act_us=21975000 resolution_us=1000
+t=21995 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=438 err=OK errors=0 nv=0 phase=0
+EVT n=12 rx_us=21766000 act_us=21996000 resolution_us=1000
+t=22018 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=439 err=OK errors=0 nv=0 phase=0
+EVT n=13 rx_us=21773000 act_us=22019000 resolution_us=1000
+t=22039 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=439 err=OK errors=0 nv=0 phase=0
+EVT n=14 rx_us=21774000 act_us=22040000 resolution_us=1000
+t=22059 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=440 err=OK errors=0 nv=0 phase=0
+EVT n=15 rx_us=21774000 act_us=22062000 resolution_us=1000
+t=22082 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=440 err=OK errors=0 nv=0 phase=0
+EVT n=16 rx_us=21782000 act_us=22083000 resolution_us=1000
+t=22103 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=440 err=OK errors=0 nv=0 phase=0
+EVT n=17 rx_us=21782000 act_us=22104000 resolution_us=1000
+t=22124 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=441 err=OK errors=0 nv=0 phase=0
+EVT n=18 rx_us=21783000 act_us=22125000 resolution_us=1000
+t=22145 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=441 err=OK errors=0 nv=0 phase=0
+EVT n=19 rx_us=21790000 act_us=22146000 resolution_us=1000
+t=22168 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=442 err=OK errors=0 nv=0 phase=0
+EVT n=20 rx_us=21791000 act_us=22169000 resolution_us=1000
+t=22189 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=442 err=OK errors=0 nv=0 phase=0
+EVT n=21 rx_us=21824000 act_us=22190000 resolution_us=1000
+t=22209 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=443 err=OK errors=0 nv=0 phase=0
+EVT n=22 rx_us=21825000 act_us=22212000 resolution_us=1000
+t=22232 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=443 err=OK errors=0 nv=0 phase=0
+EVT n=23 rx_us=21825000 act_us=22233000 resolution_us=1000
+t=22253 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=443 err=OK errors=0 nv=0 phase=0
+EVT n=24 rx_us=21832000 act_us=22254000 resolution_us=1000
+t=22274 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=444 err=OK errors=0 nv=0 phase=0
+EVT n=25 rx_us=21833000 act_us=22275000 resolution_us=1000
+t=22295 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=444 err=OK errors=0 nv=0 phase=0
+EVT n=26 rx_us=21833000 act_us=22296000 resolution_us=1000
+t=22318 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=445 err=OK errors=0 nv=0 phase=0
+EVT n=27 rx_us=21834000 act_us=22319000 resolution_us=1000
+t=22339 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=445 err=OK errors=0 nv=0 phase=0
+EVT n=28 rx_us=21834000 act_us=22340000 resolution_us=1000
+t=22359 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=446 err=OK errors=0 nv=0 phase=0
+EVT n=29 rx_us=21835000 act_us=22362000 resolution_us=1000
+t=22382 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=446 err=OK errors=0 nv=0 phase=0
+EVT n=30 rx_us=21848000 act_us=22383000 resolution_us=1000
+t=22403 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=446 err=OK errors=0 nv=0 phase=0
+EVT n=31 rx_us=21849000 act_us=22404000 resolution_us=1000
+t=22424 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=447 err=OK errors=0 nv=0 phase=0
+EVT n=32 rx_us=21850000 act_us=22425000 resolution_us=1000
+t=22445 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=447 err=OK errors=0 nv=0 phase=0
+EVT n=33 rx_us=21850000 act_us=22446000 resolution_us=1000
+t=22468 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=448 err=OK errors=0 nv=0 phase=0
+EVT n=34 rx_us=21851000 act_us=22469000 resolution_us=1000
+t=22489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=448 err=OK errors=0 nv=0 phase=0
+t=22989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=458 err=OK errors=0 nv=0 phase=0
+t=23489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=468 err=OK errors=0 nv=0 phase=0
+t=23989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=478 err=OK errors=0 nv=0 phase=0
+t=24489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=488 err=OK errors=0 nv=0 phase=0
+t=24989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=498 err=OK errors=0 nv=0 phase=0
+t=25489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=508 err=OK errors=0 nv=0 phase=0
+t=25989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=518 err=OK errors=0 nv=0 phase=0
+t=26489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=528 err=OK errors=0 nv=0 phase=0
+t=26989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=538 err=OK errors=0 nv=0 phase=0
+t=27489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=548 err=OK errors=0 nv=0 phase=0
+t=27989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=558 err=OK errors=0 nv=0 phase=0
+t=28489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=568 err=OK errors=0 nv=0 phase=0
+t=28989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=578 err=OK errors=0 nv=0 phase=0
+t=29489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=588 err=OK errors=0 nv=0 phase=0
+t=29989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=598 err=OK errors=0 nv=0 phase=0
+t=30489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=608 err=OK errors=0 nv=0 phase=0
+t=30989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=618 err=OK errors=0 nv=0 phase=0
+t=31489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=628 err=OK errors=0 nv=0 phase=0
+t=31989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=638 err=OK errors=0 nv=0 phase=0
+t=32489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=648 err=OK errors=0 nv=0 phase=0
+t=32989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=658 err=OK errors=0 nv=0 phase=0
+t=33489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=668 err=OK errors=0 nv=0 phase=0
+t=33989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=678 err=OK errors=0 nv=0 phase=0
+t=34489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=688 err=OK errors=0 nv=0 phase=0
+t=34989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=698 err=OK errors=0 nv=0 phase=0
+t=35489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=708 err=OK errors=0 nv=0 phase=0
+t=35989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=718 err=OK errors=0 nv=0 phase=0
+t=36489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=728 err=OK errors=0 nv=0 phase=0
+t=36989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=738 err=OK errors=0 nv=0 phase=0
+t=37489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=748 err=OK errors=0 nv=0 phase=0
+t=37989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=758 err=OK errors=0 nv=0 phase=0
+t=38489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=768 err=OK errors=0 nv=0 phase=0
+t=38989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=778 err=OK errors=0 nv=0 phase=0
+t=39489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=788 err=OK errors=0 nv=0 phase=0
+t=39989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=798 err=OK errors=0 nv=0 phase=0
+t=40489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=808 err=OK errors=0 nv=0 phase=0
+t=40989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=818 err=OK errors=0 nv=0 phase=0
+t=41489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=828 err=OK errors=0 nv=0 phase=0
+t=41989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=838 err=OK errors=0 nv=0 phase=0
+t=42489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=848 err=OK errors=0 nv=0 phase=0
+t=42989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=858 err=OK errors=0 nv=0 phase=0
+t=43489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=868 err=OK errors=0 nv=0 phase=0
+t=43989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=878 err=OK errors=0 nv=0 phase=0
+t=44489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=888 err=OK errors=0 nv=0 phase=0
+t=44989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=898 err=OK errors=0 nv=0 phase=0
+t=45489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=908 err=OK errors=0 nv=0 phase=0
+t=45989 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=918 err=OK errors=0 nv=0 phase=0
+t=46489 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=928 err=OK errors=0 nv=0 phase=0
+ACK n=35 cmd=2 ok=1 t_us=46891000
+EVT n=35 rx_us=46891000 act_us=46891000 resolution_us=1000
+STAT name=control n=27604 timing=unavailable resolution_us=1000
+STAT name=adc n=27610 timing=unavailable resolution_us=1000
+STAT name=command n=27619 timing=unavailable resolution_us=1000
+STAT name=flash n=0 timing=unavailable resolution_us=1000
+STAT name=telemetry n=27632 timing=unavailable resolution_us=1000
+STAT name=loop_body n=27640 timing=unavailable resolution_us=1000
+STAT name=loop_period n=27647 timing=unavailable resolution_us=1000
+STAT name=command_latency n=33 timing=unavailable resolution_us=1000
+SAMPLE n=565 min_us=50000 avg_us=50000 max_us=50000 jitter_min=0 jitter_max=0 skipped=0 late_ms=0 resolution_us=1000
+RESOURCE t_ms=46977 load_permille=unavailable stack=688 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=35 tx_lost=0
+RXDIAG arm=241 ok=241 fail=0 bytes=240 status=0 state=34 abort_fail=0 pending=0
+COUNTERS loop_skip=611 command_late=30 adc_timeouts=0 adc_service_max_ms=1 command_resolution_us=1000
+t=47012 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=939 err=OK errors=0 nv=0 phase=0
+t=47512 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=949 err=OK errors=0 nv=0 phase=0
+t=48012 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=959 err=OK errors=0 nv=0 phase=0
+t=48512 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=969 err=OK errors=0 nv=0 phase=0
+t=49012 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=979 err=OK errors=0 nv=0 phase=0
+t=49512 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=989 err=OK errors=0 nv=0 phase=0
+t=50012 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=999 err=OK errors=0 nv=0 phase=0
+t=50512 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=1009 err=OK errors=0 nv=0 phase=0
+t=51012 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=1019 err=OK errors=0 nv=0 phase=0
+t=51512 id=68 state=LEVEL x=0 y=0 limx=2000 limy=2000 angle=0 adc=1365 adc_ok=1 seq=1029 err=OK errors=0 nv=0 phase=0

@@ -1,0 +1,20 @@
+[
+  {
+    "host_seconds": 3.0359484999935376,
+    "mcu_ms_latest": 16118,
+    "command": "VERSION",
+    "tx_hex": "56455253494f4e0a"
+  },
+  {
+    "host_seconds": 7.121908667002572,
+    "mcu_ms_latest": 20118,
+    "command": "RESET",
+    "tx_hex": "52455345540a"
+  },
+  {
+    "host_seconds": 195.15931474999525,
+    "mcu_ms_latest": 208118,
+    "command": "STATS",
+    "tx_hex": "53544154530a"
+  }
+]
