@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-17T19:31:58.655558+00:00",
+  "sample": {
+    "continuous_mcu_ms": 180000,
+    "boot_count": 0,
+    "bytes": 47156,
+    "errors": [],
+    "stage": "run"
+  },
+  "mcu_last": 194709,
+  "maximum_gap_ms": 500,
+  "identification_lines": [
+    "VERSION git=76ba62a2b1e5-candidate source=156cce9152e16852\r"
+  ],
+  "readback": [
+    "NV available=0 seq=0 valid=0 rejected=64 failures=0 done=0 stable_ms=0 samples=0 x=0 y=0 erase=0 checked=0 bad=4294967295"
+  ],
+  "next": "passive wait for atomic S2.result.json; native VCD full BOOT and ADC check after Stop"
+}

@@ -1,0 +1,6 @@
+STACK mode=3 tick_hz=1000 check=0
+RESOURCE phase=9 count=2 total_ms=6
+TASK id=1 runtime_ms=5 free_words=0
+TASK id=2 runtime_ms=0 free_words=77
+HEAP free=3640 minimum=3640 reserved=4608
+STACK returned mode=3 switches=2 t=20

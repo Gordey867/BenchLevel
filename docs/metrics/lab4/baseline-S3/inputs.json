@@ -1,0 +1,632 @@
+[
+  {
+    "host_s": 0.5958596249984112,
+    "latest_mcu_ms": 8618,
+    "command": "VERSION",
+    "bytes_hex": "56455253494f4e0a"
+  },
+  {
+    "host_s": 0.6978713750140741,
+    "latest_mcu_ms": 8618,
+    "command": "CAL",
+    "bytes_hex": "43414c0a"
+  },
+  {
+    "host_s": 1.7288894160010386,
+    "latest_mcu_ms": 9759,
+    "command": "RESET",
+    "bytes_hex": "52455345540a"
+  },
+  {
+    "host_s": 8.24064725000062,
+    "latest_mcu_ms": 16259,
+    "command": "STATS",
+    "bytes_hex": "53544154530a"
+  },
+  {
+    "host_s": 8.261525041016284,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.265332083014073,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.268412875011563,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.27150270799757,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.274905041005695,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.278028666012688,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.281454166019103,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.284636124997633,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.287973041005898,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.29167404101463,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.294929333002074,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.298376416001702,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.301428666018182,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.30433704101597,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.307581375003792,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.31060729100136,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.313887374999467,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.31680079101352,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.319412540993653,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.322908083006041,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.325877208000747,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.328756833012449,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.331759041000623,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.334709916001884,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.337655291019473,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.340835500013782,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.343600874999538,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.346794665994821,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.34997900002054,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 8.35296187500353,
+    "latest_mcu_ms": 16259,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.545466708019376,
+    "latest_mcu_ms": 26574,
+    "command": "STATS",
+    "bytes_hex": "53544154530a"
+  },
+  {
+    "host_s": 18.569993915996747,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.573144416004652,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.57624358299654,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.5793443750008,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.582624041009694,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.585445291013457,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.588695125014056,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.591856790997554,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.59501179101062,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.597986915992806,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.60116404099972,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.60395270801382,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.60739570800797,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.610516874992754,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.613977291010087,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.617030291003175,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.620059915992897,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.623072999995202,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.626352833001874,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.629260125017026,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.632571750000352,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.635617583000567,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.639007958001457,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.642111374996603,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.645267582993256,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.648773416003678,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.651827374997083,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.655322875012644,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.658430540992413,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 18.661245333001716,
+    "latest_mcu_ms": 26574,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.337686208018567,
+    "latest_mcu_ms": 36389,
+    "command": "STATS",
+    "bytes_hex": "53544154530a"
+  },
+  {
+    "host_s": 28.36312141601229,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.369874750002054,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.37312608299544,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.377629583003,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.380876041017473,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.38494304101914,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.388228833005996,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.39152775000548,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.39604187500663,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.40084216601099,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.404289250000147,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.407627708016662,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.411773208004888,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.415827707998687,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.420076500013238,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.422779083019122,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.427992041019024,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.4308420830057,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.4347575410211,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.438164666004013,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.44139337501838,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.44470658301725,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.448055208020378,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.453746665996732,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.459587541001383,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.464810958015732,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.472268790996168,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.47930633299984,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.48262920801062,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 28.486902750009904,
+    "latest_mcu_ms": 36389,
+    "command": "STATUS",
+    "bytes_hex": "5354415455530a"
+  },
+  {
+    "host_s": 67.21967375001987,
+    "latest_mcu_ms": 75182,
+    "command": "PERIOD 10",
+    "bytes_hex": "504552494f442031300a"
+  },
+  {
+    "host_s": 67.6318557500199,
+    "latest_mcu_ms": 75682,
+    "command": "RESET",
+    "bytes_hex": "52455345540a"
+  },
+  {
+    "host_s": 88.67011375000584,
+    "latest_mcu_ms": 96682,
+    "command": "STATS",
+    "bytes_hex": "53544154530a"
+  },
+  {
+    "host_s": 97.14335916601704,
+    "latest_mcu_ms": 105182,
+    "command": "PERIOD 2",
+    "bytes_hex": "504552494f4420320a"
+  },
+  {
+    "host_s": 97.65792970801704,
+    "latest_mcu_ms": 105682,
+    "command": "RESET",
+    "bytes_hex": "52455345540a"
+  },
+  {
+    "host_s": 118.70842641600757,
+    "latest_mcu_ms": 126682,
+    "command": "STATS",
+    "bytes_hex": "53544154530a"
+  },
+  {
+    "host_s": 127.16814670801978,
+    "latest_mcu_ms": 135182,
+    "command": "PERIOD 50",
+    "bytes_hex": "504552494f442035300a"
+  },
+  {
+    "host_s": 127.6889931250189,
+    "latest_mcu_ms": 135682,
+    "command": "RESET",
+    "bytes_hex": "52455345540a"
+  },
+  {
+    "host_s": 167.12821437499952,
+    "latest_mcu_ms": 175182,
+    "command": "STATS",
+    "bytes_hex": "53544154530a"
+  }
+]

@@ -1,0 +1,827 @@
+{
+  "vcd_sha256": "37a3f5cb593ba55c7f3db2512117a20e71679daf73ac8a8d682a34d7f2891513",
+  "uart_sha256": "ee8e3b898051172fc547ee3f60fa85f3fd77470c67c39af5b3c58994f73ff497",
+  "capture_last_ms": 277712.851775,
+  "mcu_ms": 165423,
+  "boot": [
+    "BOOT BenchLevel git=76ba62a2b1e5-candidate source=156cce9152e16852 clock=HAL_TICK_1ms HCLK=48000000 nv=0"
+  ],
+  "adc_edges": 3308,
+  "adc_vcd_span_ms": 165346.5557,
+  "rx_commands": 105,
+  "actions": 105,
+  "evt_events": 105,
+  "rx_invalid_stop": 0,
+  "tx_invalid_stop": 0,
+  "pairs_validated": true,
+  "bursts_overlapping_stats": [
+    {
+      "window_ms": [
+        16328.537875,
+        16438.967780555555
+      ],
+      "latency_ms": {
+        "n": 30,
+        "minimum": 98.98756944444466,
+        "mean": 360.672707777778,
+        "maximum": 623.4677444444446
+      },
+      "first_evt": "EVT n=5 rx_us=16339000 act_us=16438000 resolution_us=1000"
+    },
+    {
+      "window_ms": [
+        26638.297875,
+        26748.87395555556
+      ],
+      "latency_ms": {
+        "n": 30,
+        "minimum": 100.63326944444275,
+        "mean": 366.65023527777606,
+        "maximum": 629.7756444444427
+      },
+      "first_evt": "EVT n=36 rx_us=26648000 act_us=26748000 resolution_us=1000"
+    },
+    {
+      "window_ms": [
+        36426.10245,
+        36538.876480555555
+      ],
+      "latency_ms": {
+        "n": 25,
+        "minimum": 104.30019444444275,
+        "mean": 310.20517844444277,
+        "maximum": 518.3865444444427
+      },
+      "first_evt": "EVT n=67 rx_us=36435000 act_us=36539000 resolution_us=1000"
+    }
+  ],
+  "total_overlap_pairs": 85,
+  "forced_periods": [
+    {
+      "command": "PERIOD 10",
+      "wire_time_ms": 75300.73828055555,
+      "sample": "SAMPLE n=2111 min_us=10000 avg_us=10000 max_us=10000 jitter_min=0 jitter_max=0 skipped=0 late_ms=0 resolution_us=1000"
+    },
+    {
+      "command": "PERIOD 2",
+      "wire_time_ms": 105225.74148055556,
+      "sample": "SAMPLE n=4224 min_us=5000 avg_us=5000 max_us=6000 jitter_min=0 jitter_max=4000 skipped=6340 late_ms=5 resolution_us=1000"
+    },
+    {
+      "command": "PERIOD 50",
+      "wire_time_ms": 135250.81155555556,
+      "sample": "SAMPLE n=789 min_us=50000 avg_us=50000 max_us=50000 jitter_min=0 jitter_max=0 skipped=0 late_ms=0 resolution_us=1000"
+    }
+  ],
+  "resource_lines": [
+    "RESOURCE t_ms=16401 load_permille=unavailable stack=628 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=4 tx_lost=0",
+    "COUNTERS loop_skip=148 command_late=0 adc_timeouts=0 adc_service_max_ms=1 command_resolution_us=1000",
+    "RESOURCE t_ms=26709 load_permille=unavailable stack=648 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=35 tx_lost=0",
+    "COUNTERS loop_skip=389 command_late=30 adc_timeouts=0 adc_service_max_ms=2 command_resolution_us=1000",
+    "RESOURCE t_ms=36501 load_permille=unavailable stack=648 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=66 tx_lost=0",
+    "COUNTERS loop_skip=624 command_late=60 adc_timeouts=0 adc_service_max_ms=2 command_resolution_us=1000",
+    "RESOURCE t_ms=96840 load_permille=unavailable stack=648 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=99 tx_lost=0",
+    "COUNTERS loop_skip=2159 command_late=0 adc_timeouts=0 adc_service_max_ms=1 command_resolution_us=1000",
+    "RESOURCE t_ms=126878 load_permille=unavailable stack=648 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=102 tx_lost=0",
+    "COUNTERS loop_skip=4280 command_late=0 adc_timeouts=0 adc_service_max_ms=2 command_resolution_us=1000",
+    "RESOURCE t_ms=175295 load_permille=unavailable stack=648 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=105 tx_lost=0",
+    "COUNTERS loop_skip=792 command_late=0 adc_timeouts=0 adc_service_max_ms=1 command_resolution_us=1000"
+  ],
+  "pairs": [
+    {
+      "command": "VERSION",
+      "rx_stop_ns": 8674817630.555555,
+      "action_ns": 8676201825,
+      "latency_ms": 1.3841944444446563,
+      "evt": "EVT n=1 rx_us=8672000 act_us=8673000 resolution_us=1000"
+    },
+    {
+      "command": "CAL",
+      "rx_stop_ns": 8775071505.555555,
+      "action_ns": 8776335500,
+      "latency_ms": 1.2639944444446565,
+      "evt": "EVT n=2 rx_us=8772000 act_us=8773000 resolution_us=1000"
+    },
+    {
+      "command": "RESET",
+      "rx_stop_ns": 9808955730.555555,
+      "action_ns": 9810778500,
+      "latency_ms": 1.8227694444446563,
+      "evt": "EVT n=3 rx_us=9806000 act_us=9807000 resolution_us=1000"
+    },
+    {
+      "command": "STATS",
+      "rx_stop_ns": 16317218605.555555,
+      "action_ns": 16318463875,
+      "latency_ms": 1.2452694444446564,
+      "evt": "EVT n=4 rx_us=16315000 act_us=16315000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16341905755.555555,
+      "action_ns": 16440893325,
+      "latency_ms": 98.98756944444466,
+      "evt": "EVT n=5 rx_us=16339000 act_us=16438000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16342513905.555555,
+      "action_ns": 16461245400,
+      "latency_ms": 118.73149444444465,
+      "evt": "EVT n=6 rx_us=16340000 act_us=16458000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16343122080.555555,
+      "action_ns": 16482872200,
+      "latency_ms": 139.75011944444466,
+      "evt": "EVT n=7 rx_us=16341000 act_us=16480000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16350605805.555555,
+      "action_ns": 16503874025,
+      "latency_ms": 153.26821944444467,
+      "evt": "EVT n=8 rx_us=16348000 act_us=16501000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16351213955.555555,
+      "action_ns": 16524873825,
+      "latency_ms": 173.65986944444467,
+      "evt": "EVT n=9 rx_us=16349000 act_us=16522000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16358006005.555555,
+      "action_ns": 16545886400,
+      "latency_ms": 187.88039444444465,
+      "evt": "EVT n=10 rx_us=16356000 act_us=16543000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16358614155.555555,
+      "action_ns": 16566880950,
+      "latency_ms": 208.26679444444466,
+      "evt": "EVT n=11 rx_us=16356000 act_us=16564000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16366232430.555555,
+      "action_ns": 16587884775,
+      "latency_ms": 221.65234444444465,
+      "evt": "EVT n=12 rx_us=16364000 act_us=16585000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16366840605.555555,
+      "action_ns": 16608919325,
+      "latency_ms": 242.07871944444466,
+      "evt": "EVT n=13 rx_us=16364000 act_us=16606000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16374671930.555555,
+      "action_ns": 16629889650,
+      "latency_ms": 255.21771944444467,
+      "evt": "EVT n=14 rx_us=16372000 act_us=16627000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16375280080.555555,
+      "action_ns": 16650880200,
+      "latency_ms": 275.60011944444466,
+      "evt": "EVT n=15 rx_us=16373000 act_us=16648000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16375888230.555555,
+      "action_ns": 16671882775,
+      "latency_ms": 295.99454444444467,
+      "evt": "EVT n=16 rx_us=16373000 act_us=16669000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16376496405.555555,
+      "action_ns": 16692883325,
+      "latency_ms": 316.38691944444463,
+      "evt": "EVT n=17 rx_us=16374000 act_us=16690000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16384106455.555555,
+      "action_ns": 16714998100,
+      "latency_ms": 330.89164444444464,
+      "evt": "EVT n=18 rx_us=16382000 act_us=16712000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16384714605.555555,
+      "action_ns": 16735882675,
+      "latency_ms": 351.16806944444465,
+      "evt": "EVT n=19 rx_us=16382000 act_us=16733000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16392045830.555555,
+      "action_ns": 16756876000,
+      "latency_ms": 364.83016944444466,
+      "evt": "EVT n=20 rx_us=16390000 act_us=16754000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16392653980.555555,
+      "action_ns": 16777876800,
+      "latency_ms": 385.22281944444467,
+      "evt": "EVT n=21 rx_us=16390000 act_us=16775000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16393262155.555555,
+      "action_ns": 16798875875,
+      "latency_ms": 405.61371944444465,
+      "evt": "EVT n=22 rx_us=16391000 act_us=16796000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16400606480.555555,
+      "action_ns": 16821877650,
+      "latency_ms": 421.27116944444464,
+      "evt": "EVT n=23 rx_us=16398000 act_us=16819000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16401214630.555555,
+      "action_ns": 16842874700,
+      "latency_ms": 441.6600694444447,
+      "evt": "EVT n=24 rx_us=16399000 act_us=16840000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16401822780.555555,
+      "action_ns": 16864995225,
+      "latency_ms": 463.17244444444464,
+      "evt": "EVT n=25 rx_us=16399000 act_us=16862000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16408906530.555555,
+      "action_ns": 16885877300,
+      "latency_ms": 476.97076944444467,
+      "evt": "EVT n=26 rx_us=16406000 act_us=16883000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16409514680.555555,
+      "action_ns": 16906873875,
+      "latency_ms": 497.35919444444465,
+      "evt": "EVT n=27 rx_us=16407000 act_us=16904000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16410122830.555555,
+      "action_ns": 16927873675,
+      "latency_ms": 517.7508444444446,
+      "evt": "EVT n=28 rx_us=16408000 act_us=16925000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16417306705.555555,
+      "action_ns": 16948877500,
+      "latency_ms": 531.5707944444447,
+      "evt": "EVT n=29 rx_us=16415000 act_us=16946000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16417914855.555555,
+      "action_ns": 16971871275,
+      "latency_ms": 553.9564194444447,
+      "evt": "EVT n=30 rx_us=16415000 act_us=16969000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16424706705.555555,
+      "action_ns": 16992877575,
+      "latency_ms": 568.1708694444446,
+      "evt": "EVT n=31 rx_us=16422000 act_us=16990000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16425314855.555555,
+      "action_ns": 17014991600,
+      "latency_ms": 589.6767444444447,
+      "evt": "EVT n=32 rx_us=16423000 act_us=17012000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16425923005.555555,
+      "action_ns": 17035875925,
+      "latency_ms": 609.9529194444447,
+      "evt": "EVT n=33 rx_us=16423000 act_us=17033000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 16433406755.555555,
+      "action_ns": 17056874500,
+      "latency_ms": 623.4677444444446,
+      "evt": "EVT n=34 rx_us=16431000 act_us=17054000 resolution_us=1000"
+    },
+    {
+      "command": "STATS",
+      "rx_stop_ns": 26625625605.555557,
+      "action_ns": 26627086100,
+      "latency_ms": 1.460494444442749,
+      "evt": "EVT n=35 rx_us=26623000 act_us=26624000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26650112780.555557,
+      "action_ns": 26750746050,
+      "latency_ms": 100.63326944444275,
+      "evt": "EVT n=36 rx_us=26648000 act_us=26748000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26650720930.555557,
+      "action_ns": 26771702350,
+      "latency_ms": 120.98141944444275,
+      "evt": "EVT n=37 rx_us=26648000 act_us=26769000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26651329080.555557,
+      "action_ns": 26792704925,
+      "latency_ms": 141.37584444444275,
+      "evt": "EVT n=38 rx_us=26649000 act_us=26790000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26658412880.555557,
+      "action_ns": 26814817925,
+      "latency_ms": 156.40504444444275,
+      "evt": "EVT n=39 rx_us=26656000 act_us=26812000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26659021030.555557,
+      "action_ns": 26835702275,
+      "latency_ms": 176.68124444444274,
+      "evt": "EVT n=40 rx_us=26657000 act_us=26833000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26667139230.555557,
+      "action_ns": 26856704325,
+      "latency_ms": 189.56509444444274,
+      "evt": "EVT n=41 rx_us=26665000 act_us=26854000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26667747405.555557,
+      "action_ns": 26877703150,
+      "latency_ms": 209.95574444444276,
+      "evt": "EVT n=42 rx_us=26665000 act_us=26875000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26668355555.555557,
+      "action_ns": 26898694450,
+      "latency_ms": 230.33889444444276,
+      "evt": "EVT n=43 rx_us=26666000 act_us=26896000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26675213180.555557,
+      "action_ns": 26921699475,
+      "latency_ms": 246.48629444444276,
+      "evt": "EVT n=44 rx_us=26673000 act_us=26919000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26675821330.555557,
+      "action_ns": 26942701050,
+      "latency_ms": 266.87971944444274,
+      "evt": "EVT n=45 rx_us=26674000 act_us=26940000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26676429480.555557,
+      "action_ns": 26964815550,
+      "latency_ms": 288.38606944444274,
+      "evt": "EVT n=46 rx_us=26674000 act_us=26962000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26684013205.555557,
+      "action_ns": 26985699900,
+      "latency_ms": 301.68669444444276,
+      "evt": "EVT n=47 rx_us=26682000 act_us=26983000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26684621355.555557,
+      "action_ns": 27006701950,
+      "latency_ms": 322.08059444444274,
+      "evt": "EVT n=48 rx_us=26682000 act_us=27004000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26691813405.555557,
+      "action_ns": 27027701275,
+      "latency_ms": 335.88786944444274,
+      "evt": "EVT n=49 rx_us=26690000 act_us=27025000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26692421555.555557,
+      "action_ns": 27048697825,
+      "latency_ms": 356.27626944444273,
+      "evt": "EVT n=50 rx_us=26690000 act_us=27046000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26693029705.555557,
+      "action_ns": 27071700100,
+      "latency_ms": 378.67039444444276,
+      "evt": "EVT n=51 rx_us=26691000 act_us=27069000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26700713505.555557,
+      "action_ns": 27092698425,
+      "latency_ms": 391.98491944444277,
+      "evt": "EVT n=52 rx_us=26698000 act_us=27090000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26701321655.555557,
+      "action_ns": 27114816675,
+      "latency_ms": 413.49501944444273,
+      "evt": "EVT n=53 rx_us=26699000 act_us=27112000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26701929805.555557,
+      "action_ns": 27135700775,
+      "latency_ms": 433.77096944444276,
+      "evt": "EVT n=54 rx_us=26700000 act_us=27133000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26708613655.555557,
+      "action_ns": 27156694825,
+      "latency_ms": 448.08116944444276,
+      "evt": "EVT n=55 rx_us=26706000 act_us=27154000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26709221805.555557,
+      "action_ns": 27177699650,
+      "latency_ms": 468.4778444444427,
+      "evt": "EVT n=56 rx_us=26707000 act_us=27175000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26717240105.555557,
+      "action_ns": 27198700950,
+      "latency_ms": 481.4608444444427,
+      "evt": "EVT n=57 rx_us=26715000 act_us=27196000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26717848280.555557,
+      "action_ns": 27221693975,
+      "latency_ms": 503.84569444444276,
+      "evt": "EVT n=58 rx_us=26716000 act_us=27219000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26718456430.555557,
+      "action_ns": 27242692300,
+      "latency_ms": 524.2358694444428,
+      "evt": "EVT n=59 rx_us=26716000 act_us=27240000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26725014105.555557,
+      "action_ns": 27264814300,
+      "latency_ms": 539.8001944444427,
+      "evt": "EVT n=60 rx_us=26723000 act_us=27262000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26725622255.555557,
+      "action_ns": 27285696400,
+      "latency_ms": 560.0741444444427,
+      "evt": "EVT n=61 rx_us=26723000 act_us=27283000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26733014105.555557,
+      "action_ns": 27306693200,
+      "latency_ms": 573.6790944444427,
+      "evt": "EVT n=62 rx_us=26731000 act_us=27304000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26733622255.555557,
+      "action_ns": 27327695025,
+      "latency_ms": 594.0727694444428,
+      "evt": "EVT n=63 rx_us=26731000 act_us=27325000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26734230405.555557,
+      "action_ns": 27348692825,
+      "latency_ms": 614.4624194444427,
+      "evt": "EVT n=64 rx_us=26732000 act_us=27346000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 26741914205.555557,
+      "action_ns": 27371689850,
+      "latency_ms": 629.7756444444427,
+      "evt": "EVT n=65 rx_us=26740000 act_us=27369000 resolution_us=1000"
+    },
+    {
+      "command": "STATS",
+      "rx_stop_ns": 36412421705.55556,
+      "action_ns": 36414309700,
+      "latency_ms": 1.887994444442749,
+      "evt": "EVT n=66 rx_us=36410000 act_us=36412000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36437208855.55556,
+      "action_ns": 36541509050,
+      "latency_ms": 104.30019444444275,
+      "evt": "EVT n=67 rx_us=36435000 act_us=36539000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36446509080.55556,
+      "action_ns": 36565380550,
+      "latency_ms": 118.87146944444275,
+      "evt": "EVT n=68 rx_us=36444000 act_us=36563000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36454809130.55556,
+      "action_ns": 36586508625,
+      "latency_ms": 131.69949444444276,
+      "evt": "EVT n=69 rx_us=36453000 act_us=36584000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36455417280.55556,
+      "action_ns": 36607513425,
+      "latency_ms": 152.09614444444276,
+      "evt": "EVT n=70 rx_us=36453000 act_us=36605000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36462409305.55556,
+      "action_ns": 36628508500,
+      "latency_ms": 166.09919444444276,
+      "evt": "EVT n=71 rx_us=36460000 act_us=36626000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36463017455.55556,
+      "action_ns": 36649508050,
+      "latency_ms": 186.49059444444276,
+      "evt": "EVT n=72 rx_us=36461000 act_us=36647000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36463625605.55556,
+      "action_ns": 36671509850,
+      "latency_ms": 207.88424444444274,
+      "evt": "EVT n=73 rx_us=36462000 act_us=36669000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36471109355.55556,
+      "action_ns": 36692506675,
+      "latency_ms": 221.39731944444276,
+      "evt": "EVT n=74 rx_us=36469000 act_us=36690000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36471717505.55556,
+      "action_ns": 36714619425,
+      "latency_ms": 242.90191944444274,
+      "evt": "EVT n=75 rx_us=36470000 act_us=36712000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36479509580.55556,
+      "action_ns": 36735505775,
+      "latency_ms": 255.99619444444275,
+      "evt": "EVT n=76 rx_us=36477000 act_us=36733000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36480117730.55556,
+      "action_ns": 36756506075,
+      "latency_ms": 276.38834444444274,
+      "evt": "EVT n=77 rx_us=36478000 act_us=36754000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36487409755.55556,
+      "action_ns": 36777503150,
+      "latency_ms": 290.09339444444277,
+      "evt": "EVT n=78 rx_us=36485000 act_us=36775000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36488017905.55556,
+      "action_ns": 36798504450,
+      "latency_ms": 310.48654444444276,
+      "evt": "EVT n=79 rx_us=36486000 act_us=36796000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36495609755.55556,
+      "action_ns": 36821501725,
+      "latency_ms": 325.89196944444274,
+      "evt": "EVT n=80 rx_us=36494000 act_us=36819000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36496217905.55556,
+      "action_ns": 36842499800,
+      "latency_ms": 346.28189444444274,
+      "evt": "EVT n=81 rx_us=36494000 act_us=36840000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36504709930.55556,
+      "action_ns": 36864622800,
+      "latency_ms": 359.9128694444428,
+      "evt": "EVT n=82 rx_us=36503000 act_us=36862000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36505318080.55556,
+      "action_ns": 36885499150,
+      "latency_ms": 380.18106944444276,
+      "evt": "EVT n=83 rx_us=36503000 act_us=36883000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36505926230.55556,
+      "action_ns": 36906495200,
+      "latency_ms": 400.56896944444276,
+      "evt": "EVT n=84 rx_us=36504000 act_us=36904000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36513210105.55556,
+      "action_ns": 36927498275,
+      "latency_ms": 414.28816944444276,
+      "evt": "EVT n=85 rx_us=36511000 act_us=36925000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36513818255.55556,
+      "action_ns": 36948492325,
+      "latency_ms": 434.67406944444275,
+      "evt": "EVT n=86 rx_us=36512000 act_us=36946000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36521510205.55556,
+      "action_ns": 36971493850,
+      "latency_ms": 449.98364444444275,
+      "evt": "EVT n=87 rx_us=36519000 act_us=36969000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36522118355.55556,
+      "action_ns": 36992495925,
+      "latency_ms": 470.37756944444277,
+      "evt": "EVT n=88 rx_us=36520000 act_us=36990000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36529810330.55556,
+      "action_ns": 37014612925,
+      "latency_ms": 484.8025944444428,
+      "evt": "EVT n=89 rx_us=36528000 act_us=37012000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36530418480.55556,
+      "action_ns": 37035493525,
+      "latency_ms": 505.07504444444277,
+      "evt": "EVT n=90 rx_us=36528000 act_us=37033000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36538110530.55556,
+      "action_ns": 37056497075,
+      "latency_ms": 518.3865444444427,
+      "evt": "EVT n=91 rx_us=36536000 act_us=37054000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36554723705.55556,
+      "action_ns": 37077496650,
+      "latency_ms": 522.7729444444427,
+      "evt": "EVT n=92 rx_us=36553000 act_us=37075000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36555331880.55556,
+      "action_ns": 37098494450,
+      "latency_ms": 543.1625694444427,
+      "evt": "EVT n=93 rx_us=36553000 act_us=37096000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36555940030.55556,
+      "action_ns": 37121499975,
+      "latency_ms": 565.5599444444427,
+      "evt": "EVT n=94 rx_us=36554000 act_us=37119000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36562910730.55556,
+      "action_ns": 37142489550,
+      "latency_ms": 579.5788194444427,
+      "evt": "EVT n=95 rx_us=36561000 act_us=37140000 resolution_us=1000"
+    },
+    {
+      "command": "STATUS",
+      "rx_stop_ns": 36563518880.55556,
+      "action_ns": 37164607050,
+      "latency_ms": 601.0881694444428,
+      "evt": "EVT n=96 rx_us=36561000 act_us=37162000 resolution_us=1000"
+    },
+    {
+      "command": "PERIOD 10",
+      "rx_stop_ns": 75300738280.55556,
+      "action_ns": 75302301025,
+      "latency_ms": 1.562744444442749,
+      "evt": "EVT n=97 rx_us=75299000 act_us=75300000 resolution_us=1000"
+    },
+    {
+      "command": "RESET",
+      "rx_stop_ns": 75708794505.55556,
+      "action_ns": 75710317025,
+      "latency_ms": 1.522519444442749,
+      "evt": "EVT n=98 rx_us=75708000 act_us=75708000 resolution_us=1000"
+    },
+    {
+      "command": "STATS",
+      "rx_stop_ns": 96750599130.55556,
+      "action_ns": 96751928150,
+      "latency_ms": 1.329019444442749,
+      "evt": "EVT n=99 rx_us=96750000 act_us=96750000 resolution_us=1000"
+    },
+    {
+      "command": "PERIOD 2",
+      "rx_stop_ns": 105225741480.55556,
+      "action_ns": 105228263800,
+      "latency_ms": 2.522319444442749,
+      "evt": "EVT n=100 rx_us=105225000 act_us=105227000 resolution_us=1000"
+    },
+    {
+      "command": "RESET",
+      "rx_stop_ns": 105732986280.55556,
+      "action_ns": 105736741950,
+      "latency_ms": 3.755669444442749,
+      "evt": "EVT n=101 rx_us=105732000 act_us=105735000 resolution_us=1000"
+    },
+    {
+      "command": "STATS",
+      "rx_stop_ns": 126783884230.55556,
+      "action_ns": 126787381150,
+      "latency_ms": 3.496919444442749,
+      "evt": "EVT n=102 rx_us=126784000 act_us=126786000 resolution_us=1000"
+    },
+    {
+      "command": "PERIOD 50",
+      "rx_stop_ns": 135250811555.55556,
+      "action_ns": 135252726025,
+      "latency_ms": 1.914469444442749,
+      "evt": "EVT n=103 rx_us=135251000 act_us=135252000 resolution_us=1000"
+    },
+    {
+      "command": "RESET",
+      "rx_stop_ns": 135766868780.55556,
+      "action_ns": 135768345300,
+      "latency_ms": 1.476519444442749,
+      "evt": "EVT n=104 rx_us=135767000 act_us=135768000 resolution_us=1000"
+    },
+    {
+      "command": "STATS",
+      "rx_stop_ns": 175208047080.55554,
+      "action_ns": 175209435325,
+      "latency_ms": 1.3882444444580078,
+      "evt": "EVT n=105 rx_us=175209000 act_us=175209000 resolution_us=1000"
+    }
+  ]
+}

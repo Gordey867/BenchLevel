@@ -1,0 +1,23 @@
+{
+  "scenario": "OS",
+  "valid_continuous_interval": false,
+  "functional_errors": [],
+  "fatal": null,
+  "expected_fatal": "",
+  "start_utc": "2026-11-17T18:36:38.099906+00:00",
+  "end_utc": "2026-11-17T18:37:08.488076+00:00",
+  "host_elapsed_s": 30.388116833986714,
+  "mcu_start_ms": null,
+  "mcu_end_ms": null,
+  "mcu_elapsed_ms": null,
+  "boot_count": 1,
+  "telemetry_count": 0,
+  "stage": "boot",
+  "error": "RuntimeError('no new MCU telemetry for30hostsec')",
+  "elf": "firmware.elf",
+  "elf_sha256": "dedf3014ec79da6e0d943099b71c5ff45c8d6558c1bfd3def205ac462e18967d",
+  "uart_sha256": "da2c5db39dcf0faaae55e9f52ca485879036f68cc40675dc90e0bff466df4745",
+  "bytes": 10980,
+  "required_ms": 250000,
+  "native_vcd_validation": "pending; native Stop/export required"
+}

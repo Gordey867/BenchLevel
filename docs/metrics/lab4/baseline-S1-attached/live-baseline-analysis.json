@@ -1,0 +1,59 @@
+{
+  "scenario": "S1",
+  "run": "evidence/runs-20261117/baseline-S1-attached",
+  "capture": "stands/baseline/capture.vcd",
+  "capture_sha256": "47559e28a9aaa703b9443fc8c3dbb1ec5904e27473742a6f6c9e0c8e35650c83",
+  "native_vcd_validation": "window independently covered by periodic GPIO transitions",
+  "capture_end_ns": 283254070875,
+  "vcd_window_gpio": "D7",
+  "vcd_window_transitions": 370008,
+  "vcd_window_span_ms": 184999.2911,
+  "vcd_period_ms": {
+    "n": 370007,
+    "minimum": 0.0069249999942258,
+    "mean": 0.4999886248098009,
+    "maximum": 1.4693000000042957
+  },
+  "uart_gaps_ms": {
+    "n": 370,
+    "minimum": 500,
+    "mean": 500,
+    "maximum": 500
+  },
+  "uart_rows": 371,
+  "sample_seq_delta": 3700,
+  "mcu_interval_ms": 185000,
+  "raw_boot": [],
+  "wire_boot": [
+    "BOOT BenchLevel git=76ba62a2b1e5-candidate source=156cce9152e16852 clock=HAL_TICK_1ms HCLK=48000000 nv=0"
+  ],
+  "tx_invalid_stop_candidates": 0,
+  "rx_invalid_stop_candidates": 0,
+  "commands_from_wire": [
+    "VERSION",
+    "RESET",
+    "STATS"
+  ],
+  "state_counts": {
+    "UNCAL": 371,
+    "CAL": 0,
+    "LEVEL": 0,
+    "TILT": 0,
+    "ERROR": 0
+  },
+  "sensor_error_lines": 0,
+  "readback_lines": [],
+  "stats_lines": [
+    "STAT name=control n=184886 timing=unavailable resolution_us=1000\r",
+    "STAT name=adc n=184894 timing=unavailable resolution_us=1000\r",
+    "STAT name=command n=184902 timing=unavailable resolution_us=1000\r",
+    "STAT name=flash n=0 timing=unavailable resolution_us=1000\r",
+    "STAT name=telemetry n=184916 timing=unavailable resolution_us=1000\r",
+    "STAT name=loop_body n=184924 timing=unavailable resolution_us=1000\r",
+    "STAT name=loop_period n=184931 timing=unavailable resolution_us=1000\r",
+    "STAT name=command_latency n=2 timing=unavailable resolution_us=1000\r",
+    "SAMPLE n=3698 min_us=50000 avg_us=50000 max_us=50000 jitter_min=0 jitter_max=0 skipped=0 late_ms=0 resolution_us=1000\r",
+    "RESOURCE t_ms=227783 load_permille=unavailable stack=568 heap=0 rx_lost=0 uart_errors=0 invalid=0 commands=3 tx_lost=0\r",
+    "COUNTERS loop_skip=1 command_late=0 adc_timeouts=0 adc_service_max_ms=1 command_resolution_us=1000\r"
+  ]
+}

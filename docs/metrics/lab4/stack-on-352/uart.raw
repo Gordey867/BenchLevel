@@ -1,0 +1,2 @@
+STACK mode=2 tick_hz=1000 check=2
+FATAL stack value=0 t=5

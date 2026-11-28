@@ -1,0 +1,3309 @@
+{
+  "capture": "stands/suite1000/capture.vcd",
+  "vcd_sha256": "0e35781fe93e8ba2f47eb2b1d8b0ec71517a38054443bbc30af18122e4a25023",
+  "uart_sha256": "da2c5db39dcf0faaae55e9f52ca485879036f68cc40675dc90e0bff466df4745",
+  "vcd_last_mcu_ms": 320220.472,
+  "wire_bytes": 44140,
+  "bad_stop_candidates": 0,
+  "boot": [
+    "BOOT BenchLevel OS mode=0 tick_hz=1000 heap=4608"
+  ],
+  "first_rfc2217_line": "BOOT BenchLevel OS mode=0 tick_hz=1000 heap=4608",
+  "wire_matches_rfc2217_lines": 289,
+  "rfc2217_nonempty_lines": 289,
+  "terminals": [
+    "DONE tick_hz=1000 switches=1535 t=26909"
+  ],
+  "queue": [
+    "QUEUE lost=96 timeout=1 waited_ms=20",
+    "QUEUE kept=0 t=26866 unused=0",
+    "QUEUE kept=1 t=26869 unused=0",
+    "QUEUE kept=2 t=26872 unused=0",
+    "QUEUE kept=3 t=26875 unused=0"
+  ],
+  "starve": [
+    [
+      0,
+      0,
+      17577
+    ],
+    [
+      1,
+      0,
+      17894
+    ],
+    [
+      2,
+      0,
+      18211
+    ],
+    [
+      3,
+      0,
+      18528
+    ],
+    [
+      4,
+      0,
+      18845
+    ],
+    [
+      5,
+      0,
+      19162
+    ],
+    [
+      6,
+      0,
+      19479
+    ],
+    [
+      7,
+      0,
+      19796
+    ],
+    [
+      8,
+      0,
+      20113
+    ],
+    [
+      9,
+      0,
+      20430
+    ],
+    [
+      10,
+      0,
+      20747
+    ],
+    [
+      11,
+      0,
+      21064
+    ],
+    [
+      12,
+      0,
+      21381
+    ],
+    [
+      13,
+      0,
+      21698
+    ],
+    [
+      14,
+      0,
+      22015
+    ],
+    [
+      15,
+      0,
+      22333
+    ],
+    [
+      16,
+      0,
+      22651
+    ],
+    [
+      17,
+      0,
+      22969
+    ],
+    [
+      18,
+      0,
+      23287
+    ],
+    [
+      19,
+      0,
+      23604
+    ],
+    [
+      20,
+      0,
+      23922
+    ],
+    [
+      21,
+      0,
+      24240
+    ],
+    [
+      22,
+      0,
+      24558
+    ],
+    [
+      23,
+      0,
+      24876
+    ],
+    [
+      24,
+      0,
+      25194
+    ],
+    [
+      25,
+      0,
+      25512
+    ],
+    [
+      26,
+      0,
+      25830
+    ],
+    [
+      27,
+      0,
+      26148
+    ],
+    [
+      28,
+      0,
+      26466
+    ],
+    [
+      29,
+      0,
+      26784
+    ]
+  ],
+  "recover": [
+    [
+      0,
+      1,
+      17630
+    ],
+    [
+      1,
+      2,
+      17947
+    ],
+    [
+      2,
+      3,
+      18264
+    ],
+    [
+      3,
+      4,
+      18581
+    ],
+    [
+      4,
+      5,
+      18898
+    ],
+    [
+      5,
+      6,
+      19215
+    ],
+    [
+      6,
+      7,
+      19532
+    ],
+    [
+      7,
+      8,
+      19849
+    ],
+    [
+      8,
+      9,
+      20166
+    ],
+    [
+      9,
+      10,
+      20483
+    ],
+    [
+      10,
+      11,
+      20800
+    ],
+    [
+      11,
+      12,
+      21117
+    ],
+    [
+      12,
+      13,
+      21434
+    ],
+    [
+      13,
+      14,
+      21751
+    ],
+    [
+      14,
+      15,
+      22068
+    ],
+    [
+      15,
+      16,
+      22386
+    ],
+    [
+      16,
+      17,
+      22704
+    ],
+    [
+      17,
+      18,
+      23022
+    ],
+    [
+      18,
+      19,
+      23340
+    ],
+    [
+      19,
+      20,
+      23657
+    ],
+    [
+      20,
+      21,
+      23975
+    ],
+    [
+      21,
+      22,
+      24293
+    ],
+    [
+      22,
+      23,
+      24611
+    ],
+    [
+      23,
+      24,
+      24929
+    ],
+    [
+      24,
+      25,
+      25247
+    ],
+    [
+      25,
+      26,
+      25565
+    ],
+    [
+      26,
+      27,
+      25883
+    ],
+    [
+      27,
+      28,
+      26201
+    ],
+    [
+      28,
+      29,
+      26519
+    ],
+    [
+      29,
+      30,
+      26837
+    ]
+  ],
+  "resources": [
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 17320,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 366,
+          "free_words": 295
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 150,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 0,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 17550,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 396,
+          "free_words": 285
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 150,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 17603,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 429,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 170,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 17637,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 429,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 170,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 17867,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 493,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 170,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 17920,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 526,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 190,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 17954,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 526,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 190,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 18184,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 590,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 190,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 18237,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 623,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 210,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 18271,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 623,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 210,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 18501,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 687,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 210,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 18554,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 720,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 230,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 18588,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 720,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 230,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 18818,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 784,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 230,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 18871,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 817,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 250,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 18905,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 817,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 250,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 19135,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 881,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 250,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 19188,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 914,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 270,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 19222,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 914,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 270,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 19452,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 978,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 270,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 19505,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1011,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 290,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 19539,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1011,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 290,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 19769,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1075,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4801,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 290,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 19822,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1108,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 309,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4802,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 19856,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1108,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 309,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4802,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 20086,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1172,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4802,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 309,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 20139,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1205,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 328,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4803,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 20173,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1205,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 328,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 1800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4803,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 20403,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1269,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4803,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 328,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 20456,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1302,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 347,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 20490,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1302,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 347,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 20720,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1366,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 347,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 20773,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1400,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 366,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 20807,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1400,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 366,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2200,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 21037,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1464,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 366,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 21090,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1498,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 385,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 21124,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1498,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 385,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2400,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 21354,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1562,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 385,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 21407,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1596,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 404,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 21441,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1596,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 404,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2600,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 21671,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1660,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 404,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 21724,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1694,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 423,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 21758,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1694,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 423,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 2800,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 21988,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1758,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 423,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 22041,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1792,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 442,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 22075,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1792,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 442,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3000,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 22306,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1856,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3201,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 442,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 22359,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1890,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 461,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3201,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 22393,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1890,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 461,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3201,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 22624,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1954,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3402,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 461,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 22677,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1988,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 480,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3402,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 22711,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 1988,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 480,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3402,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 22942,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2052,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3603,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 480,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 22995,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2086,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 499,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3603,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 23029,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2086,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 499,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3603,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 23260,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2150,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3804,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 499,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 23313,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2184,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 518,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3804,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 23347,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2184,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 518,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 3804,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 23577,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2248,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4004,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 518,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 23630,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2282,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 537,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4004,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 23664,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2282,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 537,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4004,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 23895,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2346,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4205,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 537,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 23948,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2379,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 556,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4206,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 23982,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2379,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 556,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4206,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 24213,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2443,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4407,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 556,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 24266,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2476,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 575,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4408,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 24300,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2476,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 575,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4408,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 24531,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2540,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4609,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 575,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 24584,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2574,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 594,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4609,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 24618,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2574,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 594,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4609,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 24849,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2639,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4809,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 594,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 24902,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2672,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 613,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4810,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 24936,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2672,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 613,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 4810,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 25167,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2737,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5010,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 613,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 25220,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2770,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 632,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5011,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 25254,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2770,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 632,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5011,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 25485,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2835,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5211,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 632,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 25538,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2869,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 651,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5211,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 25572,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2869,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 651,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5211,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 25803,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2934,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5411,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 651,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 25856,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2968,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 670,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5411,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 25890,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 2968,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 670,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5411,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 26121,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3033,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5611,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 670,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 26174,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3067,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 689,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5611,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 26208,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3067,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 689,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5611,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 26439,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3132,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5811,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 689,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 26492,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3166,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 708,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5811,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "task_count": 5,
+      "total_ms": 26526,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3166,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 708,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 5811,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "task_count": 5,
+      "total_ms": 26757,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3231,
+          "free_words": 276
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 6011,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 708,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "task_count": 5,
+      "total_ms": 26810,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3265,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 727,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 6011,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "task_count": 5,
+      "total_ms": 26881,
+      "tasks": [
+        {
+          "task_id": 1,
+          "runtime_ms": 3301,
+          "free_words": 276
+        },
+        {
+          "task_id": 5,
+          "runtime_ms": 747,
+          "free_words": 77
+        },
+        {
+          "task_id": 3,
+          "runtime_ms": 12000,
+          "free_words": 101
+        },
+        {
+          "task_id": 2,
+          "runtime_ms": 6011,
+          "free_words": 91
+        },
+        {
+          "task_id": 4,
+          "runtime_ms": 4804,
+          "free_words": 91
+        }
+      ]
+    }
+  ],
+  "wire_heartbeats": 294,
+  "heart_mcu_bounds": [
+    26913,
+    319913
+  ],
+  "PB1_transitions": 294,
+  "tick_interval_us": {
+    "n": 320220,
+    "minimum": 971.05,
+    "mean": 999.9791666666666,
+    "maximum": 1029.125
+  },
+  "tick_width_us": {
+    "n": 320221,
+    "minimum": 7.95,
+    "mean": 12.018279094750188,
+    "maximum": 34.25
+  },
+  "minimum_heap_free_b": 472,
+  "inversion_mutex_uart_ms": {
+    "n": 30,
+    "minimum": 80,
+    "mean": 80,
+    "maximum": 80
+  },
+  "inversion_binary_uart_ms": {
+    "n": 30,
+    "minimum": 280,
+    "mean": 280,
+    "maximum": 280
+  },
+  "task_notify_uart_ms": {
+    "n": 30,
+    "minimum": 0,
+    "mean": 0,
+    "maximum": 0
+  },
+  "isr_notify_uart_ms": {
+    "n": 30,
+    "minimum": 0,
+    "mean": 0,
+    "maximum": 0
+  },
+  "inversion_mutex_gpio_us": {
+    "n": 30,
+    "minimum": 79732.575,
+    "mean": 79736.88333333333,
+    "maximum": 79831.6
+  },
+  "inversion_binary_gpio_us": {
+    "n": 30,
+    "minimum": 279607.675,
+    "mean": 279709.2166666667,
+    "maximum": 279712.925
+  },
+  "notify_task_gpio_us": {
+    "n": 30,
+    "minimum": 55.5,
+    "mean": 55.5,
+    "maximum": 55.5
+  },
+  "notify_systick_posthandler_gpio_us": {
+    "n": 30,
+    "minimum": 59.5,
+    "mean": 59.5,
+    "maximum": 59.5
+  }
+}

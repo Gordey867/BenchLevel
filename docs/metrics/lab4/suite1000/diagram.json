@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "author": "Gordey867",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 30,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 440,
+      "left": 345,
+      "attrs": {
+        "bufferSize": "4000000"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "orange",
+      []
+    ],
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "purple",
+      []
+    ],
+    [
+      "logic:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "logic:D0",
+      "nucleo:PA8",
+      "green",
+      []
+    ],
+    [
+      "logic:D1",
+      "nucleo:PA9",
+      "green",
+      []
+    ],
+    [
+      "logic:D2",
+      "nucleo:PA10",
+      "green",
+      []
+    ],
+    [
+      "logic:D3",
+      "nucleo:PA6",
+      "green",
+      []
+    ],
+    [
+      "logic:D4",
+      "nucleo:PA7",
+      "green",
+      []
+    ],
+    [
+      "logic:D5",
+      "nucleo:PB1",
+      "green",
+      []
+    ],
+    [
+      "logic:D6",
+      "nucleo:PA2",
+      "green",
+      []
+    ],
+    [
+      "logic:D7",
+      "nucleo:PA3",
+      "green",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

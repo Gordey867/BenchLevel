@@ -1,0 +1,48 @@
+{
+  "capture": "stands/stack-on-352/capture.vcd",
+  "vcd_sha256": "7c41ccaf2512131d5e7e972040e4519e6eba5e52fbe4091da30614c94c7567bc",
+  "uart_sha256": "577180ded217f3a0f89d3e56de4216fa4788f90cf5640d39018e9087ee637a80",
+  "vcd_last_mcu_ms": 25474.1079,
+  "wire_bytes": 60,
+  "bad_stop_candidates": 0,
+  "boot": [],
+  "first_rfc2217_line": "STACK mode=2 tick_hz=1000 check=2",
+  "wire_matches_rfc2217_lines": 2,
+  "rfc2217_nonempty_lines": 2,
+  "terminals": [
+    "STACK mode=2 tick_hz=1000 check=2",
+    "FATAL stack value=0 t=5"
+  ],
+  "queue": [],
+  "starve": [],
+  "recover": [],
+  "resources": [],
+  "wire_heartbeats": 0,
+  "heart_mcu_bounds": [],
+  "PB1_transitions": 0,
+  "tick_interval_us": {
+    "n": 2,
+    "minimum": 999.95,
+    "mean": 1000.0125,
+    "maximum": 1000.075
+  },
+  "tick_width_us": {
+    "n": 3,
+    "minimum": 11.55,
+    "mean": 11.741666666666667,
+    "maximum": 12.0
+  },
+  "minimum_heap_free_b": null,
+  "inversion_mutex_uart_ms": {
+    "n": 0
+  },
+  "inversion_binary_uart_ms": {
+    "n": 0
+  },
+  "task_notify_uart_ms": {
+    "n": 0
+  },
+  "isr_notify_uart_ms": {
+    "n": 0
+  }
+}

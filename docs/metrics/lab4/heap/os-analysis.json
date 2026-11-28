@@ -1,0 +1,41 @@
+{
+  "capture": "stands/heap/capture.vcd",
+  "vcd_sha256": "a0a1db0526d6cebc267ffddebfc0d4fedfb2c5c5e6a42f4bbb4843abd80ff8ce",
+  "uart_sha256": "6d4839350cd7018bb243fa3713fdd31f31a17fb49df40b38e1e6bfc805eca8b2",
+  "vcd_last_mcu_ms": 36766.955575,
+  "wire_bytes": 26,
+  "bad_stop_candidates": 0,
+  "boot": [],
+  "first_rfc2217_line": "FATAL heap value=128 t=1",
+  "wire_matches_rfc2217_lines": 1,
+  "rfc2217_nonempty_lines": 1,
+  "terminals": [
+    "FATAL heap value=128 t=1"
+  ],
+  "queue": [],
+  "starve": [],
+  "recover": [],
+  "resources": [],
+  "wire_heartbeats": 0,
+  "heart_mcu_bounds": [],
+  "PB1_transitions": 0,
+  "tick_interval_us": {
+    "n": 0
+  },
+  "tick_width_us": {
+    "n": 0
+  },
+  "minimum_heap_free_b": null,
+  "inversion_mutex_uart_ms": {
+    "n": 0
+  },
+  "inversion_binary_uart_ms": {
+    "n": 0
+  },
+  "task_notify_uart_ms": {
+    "n": 0
+  },
+  "isr_notify_uart_ms": {
+    "n": 0
+  }
+}
