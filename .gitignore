@@ -8,3 +8,21 @@ tests/build/
 *.gcda
 *.gcno
 __pycache__/
+
+# Local authoring exports and preparation files
+**/report-source/
+/docs/verification/lab1/wokwi-ui.txt
+/docs/verification/lab2/calibrated-ui.txt
+/docs/verification/lab2/final-level-ui.txt
+/docs/verification/lab2/first-simulator-failure.txt
+/docs/verification/lab2/nack-ui.txt
+/docs/verification/lab2/pot-max-ui.txt
+/docs/verification/lab2/pot-min-ui.txt
+/docs/verification/lab2/pulseview-nack-ui.txt
+/docs/verification/lab2/pulseview-normal-ui.txt
+/docs/verification/lab2/recovered-ui.txt
+/docs/verification/lab2/tilt-ui.txt
+
+# Separate Lab4 build artifacts
+firmware/build-lab4/
+firmware/build-os*/

@@ -30,6 +30,12 @@ OPT = -Os
 #######################################
 # Build path
 BUILD_DIR = build
+RTOS ?= 0
+DIAG ?= 0
+DIAG_MODE ?= 0
+ifeq ($(RTOS),1)
+BUILD_DIR = build-lab4
+endif
 
 ######################################
 # source
@@ -68,6 +74,17 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+ifeq ($(RTOS),1)
+C_SOURCES := $(filter-out Platform/platform.c,$(C_SOURCES)) Platform/platform_rtos.c \
+ Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c \
+ Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+endif
+
+ifeq ($(DIAG),1)
+BUILD_DIR = build-os$(DIAG_MODE)
+C_SOURCES := $(filter-out Platform/platform_rtos.c App/% Devices/% Platform/calibration_flash.c,$(C_SOURCES)) Platform/os_diagnostics.c
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -132,6 +149,11 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 
+ifeq ($(RTOS),1)
+C_DEFS += -DBENCH_RTOS=1 $(RTOS_DEFS) -DBENCH_DIAG_MODE=$(DIAG_MODE)
+C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+endif
+
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
@@ -151,6 +173,9 @@ CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)"
 #######################################
 # link script
 LDSCRIPT = STM32C031C6Tx_FLASH.ld
+ifeq ($(RTOS),1)
+LDSCRIPT = STM32C031C6Tx_RTOS.ld
+endif
 
 # libraries
 LIBS = -lc -lm -lnosys 
@@ -164,13 +189,16 @@ all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET
 Platform/build_id.h: FORCE
 	python3 ../tools/stamp_build.py
 
-$(BUILD_DIR)/platform.o: Platform/build_id.h
+$(BUILD_DIR)/platform.o $(BUILD_DIR)/platform_rtos.o: Platform/build_id.h
 
 $(BUILD_DIR)/main.o $(BUILD_DIR)/platform.o $(BUILD_DIR)/mpu6050.o $(BUILD_DIR)/level.o $(BUILD_DIR)/controller.o $(BUILD_DIR)/calibration_store.o $(BUILD_DIR)/console.o $(BUILD_DIR)/perf.o $(BUILD_DIR)/clock_track.o $(BUILD_DIR)/calibration_flash.o: CFLAGS += -Wextra -Werror
 
 
 #######################################
 # build the application
+
+# Naked ARM_CM0 assembly must keep its own literal pools outside LTO.
+$(BUILD_DIR)/port.o $(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
 #######################################
 # list of objects
 OBJECTS = $(addprefix $(BUILD_DIR)/,$(notdir $(C_SOURCES:.c=.o)))

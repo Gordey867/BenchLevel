@@ -96,6 +96,7 @@ void HardFault_Handler(void)
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef BENCH_RTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -122,12 +123,17 @@ void PendSV_Handler(void)
 /**
   * @brief This function handles System tick timer.
   */
+#endif
 void SysTick_Handler(void)
 {
   /* USER CODE BEGIN SysTick_IRQn 0 */
 
   /* USER CODE END SysTick_IRQn 0 */
   HAL_IncTick();
+#ifdef BENCH_RTOS
+  extern void bench_rtos_tick(void);
+  bench_rtos_tick();
+#endif
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */

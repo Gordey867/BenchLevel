@@ -103,6 +103,10 @@ int main(void)
   /* USER CODE BEGIN 2 */
 
   bench_init();
+#ifdef BENCH_RTOS
+  extern void bench_rtos_start(void);
+  bench_rtos_start();
+#endif
 
   /* USER CODE END 2 */
 
