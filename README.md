@@ -17,3 +17,5 @@
 [PRD](docs/PRD.md) · [Компоненти](docs/hardware-components.md) · [Звіт ЛР1](docs/report.md) · [Перевірки](docs/verification/lab1)
 
 Cortex-M0+ працює без FPU. Параметри Cortex-M4 із прикладу методички для цієї плати непридатні. Симуляція не підтверджує похибку фізичного приладу.
+
+[Звіт ЛР1](docs/lab1-report.pdf)
